@@ -1,7 +1,7 @@
 Welcome to the VisiCut wiki!
 
 What we have so far:
-* [How to translate VisiCut](How to translate VisiCut)
+* [How to translate VisiCut](https://github.com/t-oster/VisiCut/wiki/How-to-translate-VisiCut)
 
 ***
 
