@@ -17,19 +17,28 @@ VisiCut github fork:
 	cd $your_repository
 	git submodule init
 
-	# update
+** TODO ** explain flow: upstream -> local -> github/you -> pull-request (probably needs a chart)
+
+# update
 	git submodule update
 	git fetch origin
 	git fetch upstream
-	git merge upstream/develop
+	git merge upstream/develop # import changes from main VisiCut repository into your local one
 
-	# create a branch for your changes
+# create a new branch for your changes
+Use a separate branch for every topic (bug report, feature) you work on.
 	git branch advanced-mappings
 	git checkout advanced-mappings
 
+# Open
+switch to the branch you want to edit
+	git checkout advanced-mappings
+Start netbeans
 	netbeans .
 * Project -> Run
 * close it again
+
+
 * then start changing everything for this specific item
 * commit whenever it useful, but only if it compiles and runs
 *when it's done: commit to your repo, send pull-request
