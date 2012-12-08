@@ -7,20 +7,20 @@ Create account at github
 VisiCut github fork:
 ... TODO normal github fork
 
-`cd $your_repository`
-`git submodule init`
+	cd $your_repository
+	git submodule init
 
-`# update`
-`git submodule update`
-`git fetch origin`
-`git fetch upstream`
-`git merge upstream/develop`
+	# update
+	git submodule update
+	git fetch origin
+	git fetch upstream
+	git merge upstream/develop
 
-`# create a branch for your changes`
-`git branch advanced-mappings`
-`git checkout advanced-mappings`
+	# create a branch for your changes
+	git branch advanced-mappings
+	git checkout advanced-mappings
 
-`netbeans .`
+	netbeans .
 * Project -> Run
 * close it again
 * then start changing everything for this specific item
