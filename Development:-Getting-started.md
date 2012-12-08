@@ -2,6 +2,7 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 
 **Work in progress, please continue this!** It should explain everything from zero until the final pull-request is merged into VisiCut.
 
+**TODO** merge https://amedeo.informatik.rwth-aachen.de/groups/visicut/wiki/fc916/Developing.html into here
 
 # Necessary software
 Debian/Ubuntu: sudo apt-get install netbeans ant 
