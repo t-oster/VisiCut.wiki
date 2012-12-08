@@ -1,9 +1,16 @@
 This is a guide for people who want to start contributing to VisiCut as a developer.
 
-Work in progress, please continue this! It should explain everything from zero until the final pull-request is merged into VisiCut.
+**Work in progress, please continue this!** It should explain everything from zero until the final pull-request is merged into VisiCut.
 
 
-Create account at github
+# Necessary software
+Debian/Ubuntu: sudo apt-get install netbeans ant 
+
+**TODO** somewhere it says that netbeans must not be newer than version XY - still correct?
+
+# Initial setup
+* Create account at github
+* Fork the VisiCut repository - you now have your own VisiCut repository where you commit your changes. As soon as you have finished something, send a _pull request_ to t-oster/visicut (the main VisiCut repository).
 VisiCut github fork:
 ... TODO normal github fork
 
