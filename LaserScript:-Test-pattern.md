@@ -1,4 +1,6 @@
 Using the following LaserScript you can test several power and speed settings at once. 
+See [LaserScript](https://github.com/t-oster/VisiCut/wiki/LaserScript) for more information. 
+
 ```javascript
 var space 			= 1;
 var rectangleWidth 	= 5;
