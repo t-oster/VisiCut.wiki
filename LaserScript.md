@@ -1,5 +1,8 @@
 Besides reading design files like eps, svg etc. VisiCut can now also read and execute a javascript like language from a .ls file. 
 
+As this currently still under development you'll have to install a NightlyBuild version of Visicut:
+http://137.226.142.25:5080/wwwshare/VisiCutNightly/
+
 # Usage
 You can open a .ls file like you do other files. For mapping you can select the Everything Cut profile. You could position and/or resize it. Press execute. 
 
