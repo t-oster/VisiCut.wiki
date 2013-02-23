@@ -7,7 +7,7 @@ http://137.226.142.25:5080/wwwshare/VisiCutNightly/
 You can open a .ls file just like you do other files. For mapping you can select the *Everything cut* profile. You could position and/or resize it. Press execute. 
 
 If the order in which parts are lasercutted is important you can alter the cut profile's *Optimization* setting from *NEAREST* to *file*. You can find this under:
-`Edit > Settings > Manage Laserprofiles... > cut.`
+`Edit > Settings > Manage Laserprofiles... > cut.`  
 You could also add a new *Line Profile* for this. 
 
 # Laserscript
