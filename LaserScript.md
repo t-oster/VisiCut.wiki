@@ -52,5 +52,5 @@ for (var i = 0; i < numLines; i++)
 ```
 
 #Future
-Go at it! Pull requests and suggestions are welcome!
+Go at it! Pull requests and suggestions are welcome! 
 Keep an eye on the [issue queue](https://github.com/t-oster/VisiCut/issues) for further developments. 
