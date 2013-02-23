@@ -39,7 +39,7 @@ In the future it will be posible to disable this limit in preferences.
 var space      	= 5;
 var lineHeight 	= 5;
 var numLines	= 5;
-var x 			= 0;
+var x 		= 0;
 var speedStep = 100/(numLines-1);
 
 set("power",100);
