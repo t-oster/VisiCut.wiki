@@ -28,6 +28,11 @@ Use for setting properties like speed and power e.g.:
 set("power",50);
 set("speed",50);
 ```
+```javascript
+echo(message);
+```
+Create a alert like message for debugging purposes. 
+
 ## Sandbox
 For security reasons you can only use a subset of Java. The Math class is accessible, so you do for example:
 ```javascript
