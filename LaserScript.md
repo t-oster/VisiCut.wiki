@@ -1,13 +1,13 @@
-Besides reading design files like eps, svg etc. VisiCut can now also read and execute a javascript like language from a .ls file. 
+Besides reading design files like eps, svg etc. VisiCut can now also read and execute a javascript like language from a .ls file. This gives people a very flexible way to make lots of variation in things like speed and power.
 
 As this currently still under development you'll have to install a NightlyBuild version of Visicut:
 http://137.226.142.25:5080/wwwshare/VisiCutNightly/
 
 # Usage
-You can open a .ls file like you do other files. For mapping you can select the Everything Cut profile. You could position and/or resize it. Press execute. 
+You can open a .ls file just like you do other files. For mapping you can select the *Everything cut* profile. You could position and/or resize it. Press execute. 
 
-If order is important you can alter the cut profile's Optimization setting from Nearest to file. You can find this under Edit > Settings > Manage Laserprofiles... > cut.
-You could also add a new Line Profile for this. 
+If the order in which parts are lasercutted is important you can alter the cut profile's *Optimization* setting from *NEAREST* to *file*. You can find this under Edit > Settings > Manage Laserprofiles... > cut.
+You could also add a new *Line Profile* for this. 
 
 # Laserscript
 ## Methods
