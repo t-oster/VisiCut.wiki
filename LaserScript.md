@@ -51,7 +51,7 @@ var speedStep	= 100/(numLines-1);
 set("power",100);
 for (var i = 0; i < numLines; i++)
 {
-	setSpeed("speed",i*speedStep)
+	set("speed",i*speedStep);
 	line(x,lineHeight);
 	move(x+=space,0);
 }
