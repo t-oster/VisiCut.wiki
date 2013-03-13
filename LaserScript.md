@@ -37,8 +37,10 @@ You can check which values you can set, if you look at the "Laser Settings" pane
 ```javascript
 echo(message);
 ```
-Create a alert like message for debugging purposes. 
-
+Create a alert like message for debugging purposes. E.g.:
+```javascript
+echo("somevalue: "+somevalue);
+```
 ## Sandbox
 For security reasons you can only use a subset of Java. The Math class is accessible, so you do for example:
 ```javascript
