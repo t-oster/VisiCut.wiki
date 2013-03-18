@@ -19,6 +19,17 @@ VisiCut github fork:
 	cd $your_repository
 	git submodule init
 
+* Add the upstream to your local setup (you just want to do this once):
+
+  git remote add upstream https://github.com/t-oster/VisiCut.git 
+
+  whenever you want to pull files from the upstream (from Thomas), do this:
+
+  git pull upstream develop
+
+
+
+
 ** TODO ** explain flow: upstream -> local -> github/you -> pull-request (probably needs a chart)
 
 # update
