@@ -10,44 +10,61 @@ This should look like this:
 
 Now you can choose your language and your operation system. Download the Java SE.
 
-Open Netbeans after installing it.You can just close the welcome page in the top left corner.\
+Open Netbeans after installing it. We will need it later.
 
-[screenshot: NetBeans application]
+To get Visicut we need to open the terminal.
 
-Open the team menu in at the top, then the git menu and click on clone.. .
+First type in the address where you want to save Visicut.
 
-Now this window pops up:
+`cd some/path/for/repositries`
 
-[screenshot: NetBeans clone window]
+Now enter `git clone --recursive git://github.com/t-oster/VisiCut.git`
 
-Now you need to enter the repository URL. Just delete everything which is already in the textfield and type 
+if this works and it doesn't say `error: unknown option `recursive'
+usage: git clone [options] [--] <repo> [<dir>]
 
-in: git://github.com/t-oster/VisiCut.git and click on the next button.
+    -q, --quiet           be quiet
+    -v, --verbose         be verbose
+    -n, --no-checkout     don't create a checkout
+    --bare                create a bare repository
+    --naked               create a bare repository
+    --mirror              create a mirror repository (implies bare)
+    -l, --local           to clone from a local repository
+    --no-hardlinks        don't use local hardlinks, always copy
+    -s, --shared          setup as shared repository
+    --template <path>     path the template repository
+    --reference <repo>    reference repository
+    -o, --origin <branch>
+                          use <branch> instead of 'origin' to track upstream
+    -u, --upload-pack <path>
+                          path to git-upload-pack on the remote
+    --depth <depth>       create a shallow clone of that depth
 
-In the next screen there should be two check boxes remove the check mark from the one which says master and 
+`
 
-set a check mark at box which says develop.(we don't want to download an old and outdated Visicut build) 
+you are lucky and can skip a few steps until you see  -)(-
 
-Now click on the next button. 
+Otherwise you need to type in `git clone git://github.com/t-oster/VisiCut.git`
 
-On the next screen we don't need to change anything. So just click on the finish button.
+Type in `VisiCut`
 
-At this point we have Visicut but we can't work with it because it needs LibLasercut.
-
-To get this we need to open the terminal.
-
-First type in `cd NetBeansProjects/VisiCut`
-
-The output line should say this `fm@chambers:~/NetBeansProjects/VisiCut`
+The output line should say this `fm@chambers:~/yourpath/VisiCut`
 
 Then type in `git submodule init`
 
 The terminal should answer 
 `Submodule 'lib/LibLaserCut' (git://github.com/t-oster/LibLaserCut.git) registered for path 'lib/LibLaserCut'`
 
+Now enter `git submodule update`
 
-
-
+If it answers`Initialized empty Git repository in /Users/fm/NetBeansProjects/VisiCut/lib/LibLaserCut/.git/
+remote: Counting objects: 1243, done.
+remote: Compressing objects: 100% (376/376), done.
+remote: Total 1243 (delta 632), reused 1130 (delta 519)
+Receiving objects: 100% (1243/1243), 3.30 MiB | 432 KiB/s, done.
+Resolving deltas: 100% (632/632), done.
+Submodule path 'lib/LibLaserCut': checked out '27d7f3e8bbe0b229ea23d3a54a38f0998ab50a41'`
+you are done.
 
 
 
