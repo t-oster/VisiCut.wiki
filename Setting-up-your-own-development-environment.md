@@ -14,6 +14,8 @@ Open Netbeans after installing it. We will need it later.
 
 If you use Windows you will need to install git too.
 
+Just visit this page [http://windows.github.com/](http://windows.github.com/) and press the download button.
+
 To get Visicut we need to open the terminal.
 
 First type in the address where you want to save Visicut.
@@ -86,4 +88,4 @@ Now you finished the basic set up of Visicut.
 
 
 
-# Cloning the VisiCut repository
+
