@@ -12,6 +12,8 @@ Now you can choose your language and your operation system. Download the Java SE
 
 Open Netbeans after installing it. We will need it later.
 
+If you use Windows you will need to install git too.
+
 To get Visicut we need to open the terminal.
 
 First type in the address where you want to save Visicut.
@@ -66,6 +68,18 @@ Receiving objects: 100% (1243/1243), 3.30 MiB | 432 KiB/s, done.
 Resolving deltas: 100% (632/632), done.
 Submodule path 'lib/LibLaserCut': checked out '27d7f3e8bbe0b229ea23d3a54a38f0998ab50a41'`
 you are done.
+
+Now you need to open your project with Netbeans. If you did everything right it should look like this:
+
+[screenshot: Netbeans open Visicut]
+
+Then you open LibLasercut as a new project in Netbeans.
+
+You can find it under Visicut/lib/Liblasercut .
+
+[screenshot: Open LibLasercut] 
+
+Now you finished the basic set up of Visicut.
 
 
 
