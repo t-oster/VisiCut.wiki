@@ -10,5 +10,7 @@ This should look like this:
 
 Now you can choose your language and your operation system. Download the Java SE.
 
+Open Netbeans after installing it.
+
 
 # Cloning the VisiCut repository
