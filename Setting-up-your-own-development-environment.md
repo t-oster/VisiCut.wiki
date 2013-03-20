@@ -20,7 +20,7 @@ First type in the address where you want to save Visicut.
 
 Now enter `git clone --recursive git://github.com/t-oster/VisiCut.git`
 
-if this works and it doesn't say `error: unknown option `recursive'
+if this works and it doesn't say `error: unknown option 'recursive'
 usage: git clone [options] [--] <repo> [<dir>]
 
     -q, --quiet           be quiet
@@ -57,7 +57,8 @@ The terminal should answer
 
 Now enter `git submodule update`
 
-If it answers`Initialized empty Git repository in /Users/fm/NetBeansProjects/VisiCut/lib/LibLaserCut/.git/
+If it answers
+`Initialized empty Git repository in /Users/fm/NetBeansProjects/VisiCut/lib/LibLaserCut/.git/
 remote: Counting objects: 1243, done.
 remote: Compressing objects: 100% (376/376), done.
 remote: Total 1243 (delta 632), reused 1130 (delta 519)
