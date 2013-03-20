@@ -10,7 +10,11 @@ This should look like this:
 
 Now you can choose your language and your operation system. Download the Java SE.
 
-Open Netbeans after installing it.
+Open Netbeans after installing it.You can just close the welcome page in the top left corner.\
+
+[screenshot: NetBeans application]
+
+
 
 
 # Cloning the VisiCut repository
