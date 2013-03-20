@@ -36,8 +36,15 @@ At this point we have Visicut but we can't work with it because it needs LibLase
 
 To get this we need to open the terminal.
 
+First type in `cd NetBeansProjects/VisiCut`
 
- 
+The output line should say this `fm@chambers:~/NetBeansProjects/VisiCut`
+
+Then type in `git submodule init`
+
+The terminal should answer 
+`Submodule 'lib/LibLaserCut' (git://github.com/t-oster/LibLaserCut.git) registered for path 'lib/LibLaserCut'`
+
 
 
 
