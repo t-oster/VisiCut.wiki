@@ -1,4 +1,3 @@
-
 First open Visicut and LibLasercut with NetBeans.
 
 This should look like this:
@@ -15,4 +14,6 @@ This should look like this:
 
 Then there is a new window. You should change the scroll menu Branch to origin/develop.
 
-If your Branch is new set a check at the box which says Checkout as New Branch
+If your Branch is new set a check at the box which says Checkout as New Branch.
+
+[unfinished]
