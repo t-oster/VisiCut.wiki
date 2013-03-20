@@ -22,7 +22,16 @@ Now this window pops up:
 
 Now you need to enter the repository URL. Just delete everything which is already in the textfield and type 
 
-in: git://github.com/t-oster/VisiCut.git and click on the next button. 
+in: git://github.com/t-oster/VisiCut.git and click on the next button.
+
+In the next screen there should be two check boxes remove the check mark from the one which says master and 
+
+set a check mark at box which says develop.(we don't want to download an old and outdated Visicut build) 
+
+Now click on the next button. 
+
+On the next screen we don't need to change anything. So just click on the finish button.
+ 
 
 
 
