@@ -71,6 +71,8 @@ Resolving deltas: 100% (632/632), done.
 Submodule path 'lib/LibLaserCut': checked out '27d7f3e8bbe0b229ea23d3a54a38f0998ab50a41'`
 you are done.
 
+-)(-
+
 Now you need to open your project with Netbeans. If you did everything right it should look like this:
 
 [screenshot: Netbeans open Visicut]
