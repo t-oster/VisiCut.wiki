@@ -31,6 +31,12 @@ set a check mark at box which says develop.(we don't want to download an old and
 Now click on the next button. 
 
 On the next screen we don't need to change anything. So just click on the finish button.
+
+At this point we have Visicut but we can't work with it because it needs LibLasercut.
+
+To get this we need to open the terminal.
+
+
  
 
 
