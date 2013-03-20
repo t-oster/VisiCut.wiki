@@ -14,6 +14,21 @@ Open Netbeans after installing it.You can just close the welcome page in the top
 
 [screenshot: NetBeans application]
 
+Open the team menu in at the top, then the git menu and click on clone.. .
+
+Now this window pops up:
+
+[screenshot: NetBeans clone window]
+
+Now you need to enter the repository URL. Just delete everything which is already in the textfield and type 
+
+in: git://github.com/t-oster/VisiCut.git and click on the next button. 
+
+
+
+
+
+
 
 
 
