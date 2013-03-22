@@ -1,59 +1,43 @@
 This is a guide for people who want to start contributing to VisiCut as a developer.
 
-**Work in progress, please continue this!** It should explain everything from zero until the final pull-request is merged into VisiCut.
+# Setting up the environment
+## Necessary software
+* Debian/Ubuntu: "sudo apt-get install netbeans git" (and "sudo apt get-install ant" only for compiling from command line)
+* Windows: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git>
 
-**TODO** merge https://hci.rwth-aachen.de/visicut-hacking into here
+If you want to change the GUI, some parts are created with an old UI-Editor-Version of NetBeans, which means that you have to use NetBeans <= 7.0.1 (<http://netbeans.org/downloads/7.0.1/index.html>) to change those. However we are continuing to change those to newer Version, so first try to open it with a more recent version. If you just change code, which is no UI-Form, you do not need the old version.
 
-# Necessary software
-* Debian/Ubuntu: "sudo apt-get install netbeans" (and "sudo apt get-install ant" only for compiling from command line)
-* Windows: Get NetBeans (Java SE) here: http://netbeans.org/downloads/
+## Initial setup
+* Open up a terminal (git bash on windows)
+* cd to a folder, where you want to have the VisiCut sources e.g.:
+```bash
+cd Desktop
+```
+* clone the VisiCut repository including the LibLaserCut repository
+```bash
+git clone --recursive https://github.com/t-oster/VisiCut.git
+```
+** If you get an error message that --recursive is unsupported (old version of Mac OSX e.g.), use:
+```bash
+git clone https://github.com/t-oster/VisiCut.git
+cd VisiCut
+git submodule init
+git submodule update
+```
+* Open up NetBeans
+* Open the LibLaserCut project, then the VisiCut project:
+** File->Open Project
+*** select the path where you cloned the VisiCut repository, expand it and select the subfolder "lib/LibLaserCut"
+** Hit 'Clean and Build'
+** File->Open Project
+*** now select the VisiCut path
 
-If you want to change the GUI, some parts are created with an old UI-Editor-Version of NetBeans, which means that you have to use NetBeans <= 7.0.1 (http://netbeans.org/downloads/7.0.1/index.html) to change those. However we are continuing to change those to newer Version, so first try to open it with a more recent version. If you just change code, which is no UI-Form, you do not need the old version.
+Congratulations. You should now have the latest Visicut version.
 
-# Initial setup
-* Create account at github
-* Fork the VisiCut repository - you now have your own VisiCut repository where you commit your changes. As soon as you have finished something, send a _pull request_ to t-oster/visicut (the main VisiCut repository).
-VisiCut github fork:
-... TODO normal github fork
+If you have this setup and want to start developing, always update to the latest develop-version first:
+# Updating to the latest version
+* In NetBeans, right-click on the LibLaserCut-project and select Git->Remote->Pull from Upstream
+** If there is no Pull from upstream, use Pull... and use this URL: 'https://github.com/t-oster/LibLaserCut.git'. Select the branch "develop"
+* Do the same with the VisiCut project (but use 'https://github.com/t-oster/VisiCut.git' instead).
 
-	cd $your_repository
-	git submodule init
-
-* Add the upstream to your local setup (you just want to do this once):
-
-  git remote add upstream https://github.com/t-oster/VisiCut.git 
-
-  whenever you want to pull files from the upstream (from Thomas), do this:
-
-  git pull upstream develop
-
-
-
-
-** TODO ** explain flow: upstream -> local -> github/you -> pull-request (probably needs a chart)
-
-# update
-	git submodule update
-	git fetch origin
-	git fetch upstream
-	git merge upstream/develop # import changes from main VisiCut repository into your local one
-
-# create a new branch for your changes
-Use a separate branch for every topic (bug report, feature) you work on.
-	git branch advanced-mappings
-	git checkout advanced-mappings
-
-# Open
-switch to the branch you want to edit
-	git checkout advanced-mappings
-Start netbeans
-	netbeans .
-* Project -> Run
-* close it again
-
-
-* then start changing everything for this specific item
-* commit whenever it useful, but only if it compiles and runs
-*when it's done: commit to your repo, send pull-request
-* don't mix up different changes - everytime you commit to this branch, the pull-request will change!
-* create a new branch for every topic you work on
+If you want to develop and publish a fix or a feature, read [submit a fix or feature]
