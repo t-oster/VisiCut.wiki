@@ -17,7 +17,7 @@ cd Desktop
 ```bash
 git clone --recursive https://github.com/t-oster/VisiCut.git
 ```
-** If you get an error message that --recursive is unsupported (old version of Mac OSX e.g.), use:
+ * If you get an error message that --recursive is unsupported (old version of Mac OSX e.g.), use:
 ```bash
 git clone https://github.com/t-oster/VisiCut.git
 cd VisiCut
@@ -26,18 +26,18 @@ git submodule update
 ```
 * Open up NetBeans
 * Open the LibLaserCut project, then the VisiCut project:
-** File->Open Project
-*** select the path where you cloned the VisiCut repository, expand it and select the subfolder "lib/LibLaserCut"
-** Hit 'Clean and Build'
-** File->Open Project
-*** now select the VisiCut path
+ * File->Open Project
+  * select the path where you cloned the VisiCut repository, expand it and select the subfolder "lib/LibLaserCut"
+ * Hit 'Clean and Build'
+ * File->Open Project
+  * now select the VisiCut path
 
 Congratulations. You should now have the latest Visicut version.
 
 If you have this setup and want to start developing, always update to the latest develop-version first:
 # Updating to the latest version
 * In NetBeans, right-click on the LibLaserCut-project and select Git->Remote->Pull from Upstream
-** If there is no Pull from upstream, use Pull... and use this URL: 'https://github.com/t-oster/LibLaserCut.git'. Select the branch "develop"
+ * If there is no Pull from upstream, use Pull... and use this URL: 'https://github.com/t-oster/LibLaserCut.git'. Select the branch "develop"
 * Do the same with the VisiCut project (but use 'https://github.com/t-oster/VisiCut.git' instead).
 
 If you want to develop and publish a fix or a feature, read [submit a fix or feature]
