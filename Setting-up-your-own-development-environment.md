@@ -20,7 +20,7 @@ To get Visicut we need to open the terminal.
 
 First type in the address where you want to save Visicut.
 
-`cd some/path/for/repositries`
+`cd some/path/for/repositories`
 
 Now enter `git clone --recursive git://github.com/t-oster/VisiCut.git`
 
