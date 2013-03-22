@@ -40,4 +40,4 @@ If you have this setup and want to start developing, always update to the latest
  * If there is no Pull from upstream, use Pull... and use this URL: 'https://github.com/t-oster/LibLaserCut.git'. Select the branch "develop"
 * Do the same with the VisiCut project (but use 'https://github.com/t-oster/VisiCut.git' instead).
 
-If you want to develop and publish a fix or a feature, read [submit a fix or feature]
+If you want to develop and publish a fix or a feature, read [submit a fix or feature](https://github.com/t-oster/VisiCut/wiki/submit-a-fix-or-feature)
