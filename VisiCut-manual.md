@@ -29,6 +29,8 @@ You can adjust the settings of every laserprofile. Below are the properties. You
 
 ## Using material presets
 
+To use a material preset just click on the button right to the textfield which says "Material". Now you only need to choose the material you want to cut in the menu which pops up.
+
 ## Inkscape and Illustrator extensions
 
 ## Laserscript
