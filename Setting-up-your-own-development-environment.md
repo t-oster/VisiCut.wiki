@@ -1,3 +1,5 @@
+THIS PAGE IS NOT COMPLETE. See <https://github.com/t-oster/VisiCut/wiki/Development:-Getting-started>
+
 # Setting up NetBeans
 
 First of all we need to set up Netbeans.
@@ -84,7 +86,6 @@ You can find it under Visicut/lib/Liblasercut .
 [screenshot: Open LibLasercut] 
 
 Now you finished the basic set up of Visicut.
-
 
 
 
