@@ -2,8 +2,8 @@
 * [Manual](VisiCut-manual)
 * [Version History](Version-History)
 * [Sorting Strategies](Documentation:-Sorting-strategies)
-* [Laser Script][LaserScript)
-* [Laser Script Test Pattern](LaserScript:-Test-pattern)
+* [Laser Script](LaserScript)
+ * [Laser Script Test Pattern](LaserScript:-Test-pattern)
 * [How to translate VisiCut](How-to-translate-VisiCut)
 
 # For Developers
