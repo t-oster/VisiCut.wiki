@@ -4,6 +4,7 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 ## Necessary software
 * Debian/Ubuntu: "sudo apt-get install netbeans git" (and "sudo apt get-install ant" only for compiling from command line)
 * Windows: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git>
+* OS X: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <http://git-scm.com/downloads/>.
 
 If you want to change the GUI, some parts are created with an old UI-Editor-Version of NetBeans, which means that you have to use NetBeans <= 7.0.1 (<http://netbeans.org/downloads/7.0.1/index.html>) to change those. However we are continuing to change those to newer Version, so first try to open it with a more recent version. If you just change code, which is no UI-Form, you do not need the old version.
 
