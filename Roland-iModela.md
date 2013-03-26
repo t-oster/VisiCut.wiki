@@ -14,6 +14,7 @@ We are working on a new driver for the Roland iModela mill. If you want to test,
 * Plug in the mill and check the output of `dmesg` to see if a device like `/dev/usb/lp0` is added.
 * Check the access rights (e.g. `ls -l /dev/usb/lp0`). Probably the group is set to **lp**, so you need to be in the lp-group to have access (use `gpasswd -a <username> lp` and log out and in again).
 * In VisiCut, add a new Lasercutter, use the iModela driver and as **hostname** enter `file:///dev/usb/lp0`, depending on which device was added in the previous step
+ * Hint for debugging and developing: You can use any file-URI, so you can read the G-Code which is generated, before sending it manually to the mill with `cat somefile.ngc > /dev/usb/lp0`
 * Should work. Be careful, since the driver is not fully tested yet.
 
 ## Using the driver over the network from Windows/Mac OSX etc
