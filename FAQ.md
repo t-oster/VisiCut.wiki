@@ -1,0 +1,1 @@
+Text problems with Inkscape
