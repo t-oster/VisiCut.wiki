@@ -3,6 +3,7 @@ Feel free to enrich this wiki with your knowledge.
 
 ## For Users
 * [Manual](https://github.com/t-oster/VisiCut/wiki/VisiCut-manual)
+* [FAQ](https://github.com/t-oster/VisiCut/wiki/FAQ)
 * [Version History](https://github.com/t-oster/VisiCut/wiki/Version-History)
 * [Sorting Strategies](https://github.com/t-oster/VisiCut/wiki/Documentation:-Sorting-strategies)
 * [Laser Script](https://github.com/t-oster/VisiCut/wiki/LaserScript)
