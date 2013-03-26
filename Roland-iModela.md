@@ -20,4 +20,4 @@ We are working on a new driver for the Roland iModela mill. If you want to test,
 * On the other computers, install VisiCut (from the feature-imodela branch), add a new Lasercutter with the imodela-driver and use the hostname/port combination of the linux-box
 * Works well with the Raspberry Pi.
 
-I would like comments and suggestions. Feel free to fill the (Issues list)(https://github.com/t-oster/VisiCut/issues) or improve the Wiki. 
+I would like comments and suggestions. Feel free to fill the [Issues list](https://github.com/t-oster/VisiCut/issues) or improve the Wiki. 
