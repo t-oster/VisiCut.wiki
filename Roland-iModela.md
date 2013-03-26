@@ -1,7 +1,7 @@
 We are working on a new driver for the Roland iModela mill. If you want to test, please follow the steps
 # Change the Input Format
 * To make the mill work with VisiCut, you first have to change the input format to N-Code:
- *In Windows, open **iModela Controller**
+ * In Windows, open **iModela Controller**
  * Click on **Setup**
  * Select **N-Code** as Format
 # Get the driver
