@@ -38,7 +38,7 @@ To use a material preset just click on the button right to the textfield which s
 See: https://github.com/t-oster/VisiCut/wiki/LaserScript
 
 ## Filetypes
-Visicut supports the following filetypes: svg, eps, ls (laserscript), ...
+Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), ...
 
 ## Lasercutter properties
 **Additional space per Raster line**: How much the laserhead overshoots the drawing so it can accelerate and deaccelerate. This makes sure the laser doesn't engrave deeper towards the edges because of speed differences. 
