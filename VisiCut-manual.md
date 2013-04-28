@@ -11,7 +11,7 @@ This manual needs work, please contribute if you can.
 Then make a raster job where every black pixel is "laser-on" and every white pixel is "laser-off"  
 Resolution: Resolution of conversion. Lower resolution makes bigger pixels and less vertical lines. Less vertical lines means you might see the actual lines and you cut less deep. 
 **Engrave 3d**: Take a bitmap and convert it to GREYSCALE. Make a raster-job where every pixel is black=laser 100%, white laser=0% and all in between linearly interpolated.  
-The LAOS firmware does not support engrave 3d by default (yet), there is only some old code, converting the raster to a vector job. I do not know if it works properly, because this mode is rarely used. The Epilog cutters however fully support engrave3d.
+The LAOS firmware does not support engrave 3d by default (yet), there is only some old code, converting the raster to a vector job it also doesn't overshoot, making it cut deeper at the edges. I do not know if it works properly, because this mode is rarely used. The Epilog cutters however fully support engrave3d.
 
 ## Lasersettings  
 You can adjust the settings of every laserprofile. Below are the properties. You can add multiple treatments to one profile.   
