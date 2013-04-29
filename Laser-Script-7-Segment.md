@@ -65,9 +65,6 @@ function segment7draw (x,y,w,h,values)
     }
 }
 
-//function segment7letter (x,y,w,h,letter)
-
-
 
 function segment7write (x,y,w,string)
 {
