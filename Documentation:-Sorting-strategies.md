@@ -1,6 +1,6 @@
 ToDo: we need some more documentation (or integrate this as help inside the laser profile settings)
 
-**FILE**: elements are in the order they are saved in the file (usually the order they are stacked from "behind" to "front")
+**FILE**: elements are in the order they are saved in the file (usually the order they are stacked from "behind" to "front"). Good for LaserScript. 
 
 **NEAREST**: as fast as possible (minimal ways between two paths), but outside paths can be cut before inside ones. If you use this for cutting, there may be a problem: Big outside paths can be cut before small ones, so a big piece of material falls out or moves and then the small inside parts may not come out correctly.
 
