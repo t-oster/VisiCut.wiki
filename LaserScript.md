@@ -56,7 +56,7 @@ For security reasons you can only use a subset of Java. The Math class is access
 ```javascript
 var five = Math.abs(-5);
 ```
-In the future it will be posible to disable this limit in preferences. 
+It's posible to disable this limit in preferences. 
 
 ##Example
 ```javascript
