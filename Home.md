@@ -17,4 +17,5 @@ Feel free to enrich this wiki with your knowledge.
 * [Repository Structure](https://github.com/t-oster/VisiCut/wiki/Repository-Structure)
 
 ## For Testers (hot stuff)
+* [Parametric SVG](https://github.com/t-oster/VisiCut/wiki/Parametric-SVG)
 * [Controlling the Roland iModela](https://github.com/t-oster/VisiCut/wiki/Roland-iModela)
