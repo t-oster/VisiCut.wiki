@@ -43,6 +43,7 @@ get("power");
 get("speed");
 ```
 
+
 ```javascript
 echo(message);
 ```
