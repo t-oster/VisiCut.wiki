@@ -23,7 +23,7 @@ In this block, we define 3 parameters (width, text and numberOfBoxes). If no typ
 The parameter name may only contain [a-zA-Z0-9_-]. If you want a better description in the UI, use the "label" attribute. In fact, you can create different label for different Languages, e.g. label_de-DE = "Hallo" label_en_US = "Hi" label_en_EN = "Good day"...
 
 If you load such an SVG in VisiCut, you will get a Parameters-Panel, where you can adjust the Parameters:
-TODO: Add Picture.
+![Parameter Interface](http://137.226.142.25:5080/wwwshare/parameterwindow.jpg)
 ### Parameter Usage
 The SVG is then processed with thymeleaf (http://www.thymeleaf.org/) to generate the resulting SVG. This means you can use all Thymeleaf operations in your SVG and use the parameters you defined.
 
