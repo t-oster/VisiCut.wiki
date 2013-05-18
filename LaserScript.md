@@ -35,6 +35,15 @@ This gives you full control of the driver, but of cause makes the scripts somewh
 You can check which values you can set, if you look at the "Laser Settings" panel while the right laser-cutter is selected and a vector-profile (like cut) is selected. (E.g. the epilog does not have a frequency setting in engrave mode, but right now laser-script is always working in vector/cut-mode)
 
 ```javascript
+get(property);
+```
+You can also retrieve the power set in VisiCut using the lasersettings, e.g.:
+```javascript
+get("power");
+get("speed");
+```
+
+```javascript
 echo(message);
 ```
 Create a alert like message for debugging purposes. E.g.:
