@@ -28,6 +28,9 @@ If you load such an SVG in VisiCut, you will get a Parameters-Panel, where you c
 The SVG is then processed with thymeleaf (http://www.thymeleaf.org/) to generate the resulting SVG. This means you can use all Thymeleaf operations in your SVG and use the parameters you defined.
 
 #Examples
+
+Some examples are shipped with the VisiCut release. Just check **File->Examples->built in->Parametric**
+. If you want to see the source, browse: https://github.com/t-oster/VisiCut/tree/feature-psvg/distribute/files/examples/Parametric
 ## Show/Hide parts of the SVG
 If you want a rectangle only to be shown, if some parameter is set, you can use the "th:if"-attribute.
 Let's assume you have defined a Parameter "CutOutside" like:`<ref param="CutOutside" type="Boolean" />
