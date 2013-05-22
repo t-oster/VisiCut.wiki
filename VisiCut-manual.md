@@ -42,3 +42,4 @@ Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), ...
 
 ## Lasercutter properties
 **Additional space per Raster line**: How much the laserhead overshoots the drawing so it can accelerate and deaccelerate. This makes sure the laser doesn't engrave deeper towards the edges because of speed differences. 
+**Debug output file**: If you fill in a filename here VisiCut will create a text file with the code that's send to the lasercutter. This file is placed next to the Visicut.jar file. In the case of OS X you'll find in by right clicking on the application and selecting _Show Package contents_. Then you'l find it in _Contents/Resources/Java_.
