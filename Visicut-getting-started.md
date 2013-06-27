@@ -1,5 +1,5 @@
 ## Open a file
-eps / svg / dxf / jpg / png / ...
+svg / dxf / jpg / png / ...
 
 ## Select a mapping
 
