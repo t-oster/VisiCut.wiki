@@ -7,7 +7,8 @@ We are working on a new driver for the Roland iModela mill. If you want to test,
  * Select **N-Code** as Format
 
 ## Get the driver
-* The driver is not yet in the develop-version, so you need to download the **feature-imodela** build: (http://137.226.142.25:5080/wwwshare/VisiCutNightly/feature-imodela)
+~~* The driver is not yet in the develop-version, so you need to download the **feature-imodela** build: (http://137.226.142.25:5080/wwwshare/VisiCutNightly/feature-imodela)~~
+* The driver is now in the latest development build
 
 ## Using the driver on Linux/Unix
 * Right now, you need a Linux/Unix computer to work with the mill.
