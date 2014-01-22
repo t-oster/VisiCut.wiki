@@ -5,7 +5,7 @@ This manual needs work, please contribute if you can.
 ### custom 
 
 ## Laserprofiles
-**Cut**: Cutting trough the materials.  
+**Cut**: Cutting through the materials.  
 **Mark**: Leaving markings on materials by cutting with less power or more speed.   
 **Engrave**: Take a bitmap and "dither" it to black or white pixels (using different algorithms with different results: [Dithering algorithms](http://de.wikipedia.org/w/index.php?title=Datei:Dithering_algorithms.png&filetimestamp=20060805115053))  
 Then make a raster job where every black pixel is "laser-on" and every white pixel is "laser-off"  
