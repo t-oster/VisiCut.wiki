@@ -7,4 +7,5 @@ Stream a regular webcam using MJPG-streamer.
 http://freecode.com/projects/mjpg-streamer
 
 ## Using Raspberry PI with camera module
-Stream a Raspberry Pi Camera using MJPG-streamer. 
+Create a raspistill timelapse to a single file and stream this file using MJPG-streamer. 
+Because the raspistill timelapse has a limited time you have to create a script that keeps restarting it. 
