@@ -1,5 +1,5 @@
 ## Using VisiCam
-VisiCam does perspective correction but take a bit of processing power. 
+VisiCam does perspective correction but take a bit more processing power. 
 https://github.com/t-oster/VisiCam/wiki
 
 ## Using regular webcam
