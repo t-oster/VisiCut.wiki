@@ -9,3 +9,21 @@ http://freecode.com/projects/mjpg-streamer
 ## Using Raspberry PI with camera module
 Create a raspistill timelapse to a single file and stream this file using MJPG-streamer. 
 Because the raspistill timelapse has a limited time you have to create a script that keeps restarting it. 
+``` bash
+#!/bin/sh
+
+# keep raspistill timelapses running for an hour
+timelapseDuration=3600000 
+
+# Prepare Raspistill captures
+cd ~
+mkdir /tmp/stream
+touch /tmp/stream/pic.jpg
+
+# Start MJPG Streamer
+/usr/local/bin/mjpg_streamer -i "/usr/local/lib/input_file.so -f /tmp/stream -n pic.jpg" -o "/usr/local/lib/output_http.so -w /usr/local/www -p 8081" > /tmp/stream/mjpg_streamer.log 2>&1
+
+while true; do 
+  raspistill --nopreview -w 1280 -h 960 -q 75 -o /tmp/stream/pic.jpg -tl 1000 -t $timelapseDuration -th 0:0:0 -vf -hf > /dev/null 2> /tmp/stream/raspistill.log
+done
+```
