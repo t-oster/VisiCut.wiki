@@ -1,5 +1,4 @@
 Follow: http://skillfulness.blogspot.nl/2010/03/mjpg-streamer-documentation.html
-mjpg-streamer
 
 If you get errors like "Inappropriate ioctl for device" add `-n` in the `-i` section. 
 
