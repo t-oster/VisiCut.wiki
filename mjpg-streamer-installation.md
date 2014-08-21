@@ -1,6 +1,8 @@
 ## Installation
 Follow the following article, but make all:
+
 Run `make mjpg_streamer` instead of `make mjpg_streamer input_file.so output_http.so`.
+
 http://blog.miguelgrinberg.com/post/how-to-build-and-run-mjpg-streamer-on-the-raspberry-pi
 
 ## Configuration
