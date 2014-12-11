@@ -21,9 +21,14 @@ mkdir /tmp/stream
 touch /tmp/stream/pic.jpg
 
 # Start MJPG Streamer
-/usr/local/bin/mjpg_streamer -i "/usr/local/lib/input_file.so -f /tmp/stream -n pic.jpg" -o "/usr/local/lib/output_http.so -w /usr/local/www -p 8081" > /tmp/stream/mjpg_streamer.log 2>&1
+/usr/local/bin/mjpg_streamer -i "/usr/local/lib/input_file.so -f /tmp/stream -n pic.jpg" -o "/usr/local/lib/output_http.so -w /usr/local/www -p 8081" > /tmp/stream/mjpg_streamer.log 2>&1 &
 
 while true; do 
   raspistill --nopreview -w 1280 -h 960 -q 75 -o /tmp/stream/pic.jpg -tl 1000 -t $timelapseDuration -th 0:0:0 -vf -hf > /dev/null 2> /tmp/stream/raspistill.log
 done
 ```
+On Debian based systems (like Raspbian) you enable it by:
+
+1. Placing the file in `/etc/init.d`. 
+1. Make script executable: `sudo chmod +x /etc/init.d/{filename}`
+1. Register script to be run at start-up: `sudo update-rc.d {filename} defaults`
