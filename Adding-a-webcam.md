@@ -32,3 +32,5 @@ On Debian based systems (like Raspbian) you enable it by:
 1. Placing the file in `/etc/init.d`. 
 1. Make script executable: `sudo chmod +x /etc/init.d/{filename}`
 1. Register script to be run at start-up: `sudo update-rc.d {filename} defaults`
+
+More info: http://www.stuffaboutcode.com/2012/06/raspberry-pi-run-program-at-start-up.html
