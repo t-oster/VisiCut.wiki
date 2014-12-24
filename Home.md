@@ -10,6 +10,7 @@ Feel free to enrich this wiki with your knowledge.
  * [Laser Script Test Pattern](https://github.com/t-oster/VisiCut/wiki/LaserScript:-Test-pattern)
  * [Laser-Script 7-Segment Font](https://github.com/t-oster/VisiCut/wiki/Laser-Script-7-Segment)
 * [How to translate VisiCut](https://github.com/t-oster/VisiCut/wiki/How-to-translate-VisiCut)
+* [How to add default settings for your lab](https://github.com/t-oster/VisiCut/wiki/How-to-add-default-settings-for-your-lab)
 
 ## For Developers
 * [Getting Started](https://github.com/t-oster/VisiCut/wiki/Development:-Getting-started)
