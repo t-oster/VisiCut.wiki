@@ -34,3 +34,7 @@ On Debian based systems (like Raspbian) you enable it by:
 1. Register script to be run at start-up: `sudo update-rc.d {filename} defaults`
 
 More info: http://www.stuffaboutcode.com/2012/06/raspberry-pi-run-program-at-start-up.html
+
+## Camera mounts
+- http://www.thingiverse.com/thing:208947
+- https://youmagine.com/designs/lasercutter-camera-holder
