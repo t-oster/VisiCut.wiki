@@ -6,4 +6,4 @@ If your lab is not listed in Settings -> Download Settings, please do the follow
 
 2. Check that downloading the file  and using "Import settings..." on it works. (You may have to use "save as..." so that zip files are not automatically unzipped by your browser)
 
-3. Write a bugreport at https://github.com/t-oster/VisiCut/issues containing the URL and the name of your institution. If you know how to do it, a pull request similar to [https://github.com/mgmax/VisiCut/commit/e5bb9a87f0a13874101e715a4efc4cea9eb941bc|this one] would be even better
+3. Write a bugreport at https://github.com/t-oster/VisiCut/issues containing the URL and the name of your institution. If you know how to do it, a pull request similar to [this one](https://github.com/mgmax/VisiCut/commit/e5bb9a87f0a13874101e715a4efc4cea9eb941bc) would be even better
