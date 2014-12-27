@@ -1,11 +1,9 @@
-WARNING: This is a description for an in-progress feature request and may not yet be working.
-
 If your lab is not listed in Settings -> Download Settings, please do the following (or ask your lab provider to do so):
 
 1. Provide a settings export file at a fixed URL. The URL should not change if the file is updated, so that we don't have to change VisiCut every time.
   
   The file can be a .vcsettings created with "Export settings...", or simply a zip file that contains everything from the .visicut settings folder. I suggest keeping the settings in a github repository like https://github.com/fau-fablab/visicut-settings and just using the "Download ZIP" link https://github.com/fau-fablab/visicut-settings/archive/master.zip
 
-2. Check that downloading the file and using "Import settings..." on it works
+2. Check that downloading the file  and using "Import settings..." on it works. (You may have to use "save as..." so that zip files are not automatically unzipped by your browser)
 
-3. Write a bugreport at https://github.com/t-oster/VisiCut/issues containing the URL and the name of your institution.
+3. Write a bugreport at https://github.com/t-oster/VisiCut/issues containing the URL and the name of your institution. If you know how to do it, a pull request similar to [https://github.com/mgmax/VisiCut/commit/e5bb9a87f0a13874101e715a4efc4cea9eb941bc|this one] would be even better
