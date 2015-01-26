@@ -35,6 +35,18 @@ You can adjust the settings of every laserprofile. Below are the properties. You
 To use a material preset just click on the button right to the textfield which says "Material". Now you only need to choose the material you want to cut in the menu which pops up.
 
 ## Inkscape and Illustrator extensions
+In order to setup visicut on Win 8.1 (64bit) :
+After starting Visicut, invoking "Extras/Inkscape Erweiterung installieren" I had to manually modify the line 
+     VISICUTBIN=r"visicut"
+to
+     VISICUTBIN=r"[Path_to_visicut]\Visicut.exe"
+or else the automatic start of Visicut would not work.
+
+For some reason the script doesn't do the ".exe" extension. The 'r' in front prevents python from thinking the "\" is a special character - learned that after some googling - no pyhton expert.
+
+The error message I got before began with "Error: Can't find VisiCut at " and contained weird characters instead of the backslash.
+
+
 
 ## Laserscript
 See: https://github.com/t-oster/VisiCut/wiki/LaserScript
