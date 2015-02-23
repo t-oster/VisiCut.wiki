@@ -2,7 +2,7 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 
 # Setting up the environment
 ## Necessary software
-* Debian/Ubuntu: "sudo apt-get install netbeans git" (and "sudo apt get-install ant" only for compiling from command line)
+* Debian/Ubuntu: "sudo apt-get install netbeans git" (and "sudo apt-get install ant" only for compiling from command line)
 * Windows: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git>
 * OS X: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <http://git-scm.com/downloads>.
 
