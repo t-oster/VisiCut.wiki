@@ -2,7 +2,9 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 
 # Setting up the environment
 ## Necessary software
-* Debian/Ubuntu: ```sudo apt-get install netbeans git ant fakeroot checkinstall nsis inkscape``` (not all of these are needed for everything)
+* Debian/Ubuntu:
+  * needed: ```sudo apt-get install netbeans git```
+  * optional: ```sudo apt-get install ant fakeroot checkinstall nsis inkscape```
 * Windows:
   * Java SE Development Kit 8: <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
   * NetBeans (Java SE): <http://netbeans.org/downloads/> 
