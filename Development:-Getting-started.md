@@ -12,6 +12,8 @@ This is a guide for people who want to start contributing to VisiCut as a develo
   * if you want to build the .exe installer, you also need NSIS <http://nsis.sourceforge.net/Download>
 * OS X: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <http://git-scm.com/downloads>.
 
+If you want to build the installer, Debian/Ubuntu is recommended because you can generate the packages for all other operating systems from there.
+
 If you want to change the GUI, some parts are created with an old UI-Editor-Version of NetBeans, which means that you have to use NetBeans <= 7.0.1 (<http://netbeans.org/downloads/7.0.1/index.html>) to change those. However we are continuing to change those to newer Version, so first try to open it with a more recent version. If you just change code, which is no UI-Form, you do not need the old version.
 
 ## Initial setup
