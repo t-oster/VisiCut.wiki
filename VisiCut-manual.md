@@ -1,10 +1,43 @@
 This manual needs work, please contribute if you can. 
 
+If you find that VisiCut does not do what it should, please create an [Issue](https://github.com/t-oster/VisiCut/issues) instead of documenting the workaround here.
+
+# Loading Files
+
+## Directly in VisiCut
+Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), ...
+
+Please note that some files, especially svg, should better be opened from the Inkscape extension.
+
+## Inkscape and Illustrator extensions
+
+Especially when using inkscape, it is recommended to use the VisiCut extension instead of opening the svg file directly from VisiCut. The extension does some cleanup, converts text to path etc.
+
+In VisiCut, select Extras -> Install Inkscape extension... to install the extension to Inkscape. Then you can restart Inkscape, open a file, Extensions -> Lasercut -> Open with VisiCut.
+
+If you have selected one or more objects, only these will be sent to VisiCut.
+
+TODO document the illustrator extension
+
+
+# Lasercutting Basics
+
+## Material
+
+For each combination of material and thickness, different laser settings (speed and power) are stored for each laserprofile (cut, engrave, etc.).
 ## Mapping
-### By property
-### custom 
+The mapping determines which objects are cut, engraved or ignored.
+
+It is easiest to map by color, e.g. cut red objects, ignore blue ones and engrave the rest.
+
+TODO
 
 ## Laserprofiles
+
+The operations like cut, engrave, etc. are not fixed, but you can edit them and create custom ones. For example if you cut with too low power, you just mark the material.
+
+The default laserprofiles are:
+
 **Cut**: Cutting through the materials.  
 **Mark**: Leaving markings on materials by cutting with less power or more speed.   
 **Engrave**: Take a bitmap and "dither" it to black or white pixels (using different algorithms with different results: [Dithering algorithms](http://de.wikipedia.org/w/index.php?title=Datei:Dithering_algorithms.png&filetimestamp=20060805115053))  
@@ -15,45 +48,47 @@ Using resolution of 100dpi, 200 dpi and 300 dpi (Floyd-Steinberg dithering lagor
 ![Effect of resolutions](http://www.fablabamersfoort.nl/downloads/visicut-resolutions2.jpg)
 **Engrave 3d**: Take a bitmap and convert it to GREYSCALE. Make a raster-job where every pixel is black=laser 100%, white laser=0% and all in between linearly interpolated.  
 The LAOS firmware does not support engrave 3d by default (yet), there is only some old code, converting the raster to a vector job it also doesn't overshoot, making it cut deeper at the edges. I do not know if it works properly, because this mode is rarely used. The Epilog cutters however fully support engrave3d.
+
 ## Lasersettings  
-You can adjust the settings of every laserprofile. Below are the properties. You can add multiple treatments to one profile.   
+You can adjust the settings of every laserprofile. Below are the properties. You can add multiple treatments to one profile, which is useful for cutting very thick material in two steps.
+
+Some settings are only available on certain lasercutters.
+
 **Power**: Which percentage of max power should be used.   
 **Speed**: Which percentage of max speed should be used.   
 **Focus**: Focus of the laserbeam. Focus is counted from the top of the material, highter numbers mean greater distance between focus lens and object. Focus -1 means that the focus is inside the material, 1mm below the surface. 
-**Frequency**  
-**Ventilation**: Whether the Lasercutter should ventilate.   
-**Purge**  
+**Frequency**: TODO
+**Ventilation**: Whether the Lasercutter should ventilate. 
+**Purge**: TODO
 
 ## Positioning, resizing and rotating
 
-## Using IP camera
+TODO (but it should be easy to understand without documentation)
 
-## Importing and exporting settings
 
-## Using material presets
+# Advanced usage
 
-To use a material preset just click on the button right to the textfield which says "Material". Now you only need to choose the material you want to cut in the menu which pops up.
 
-## Inkscape and Illustrator extensions
-In order to setup visicut on Win 8.1 (64bit) :
-After starting Visicut, invoking "Extras/Inkscape Erweiterung installieren" I had to manually modify the line 
-     VISICUTBIN=r"visicut"
-to
-     VISICUTBIN=r"[Path_to_visicut]\Visicut.exe"
-or else the automatic start of Visicut would not work.
+## Using a camera
 
-For some reason the script doesn't do the ".exe" extension. The 'r' in front prevents python from thinking the "\" is a special character - learned that after some googling - no pyhton expert.
-
-The error message I got before began with "Error: Can't find VisiCut at " and contained weird characters instead of the backslash.
-
+With [VisiCam](https://github.com/t-oster/VisiCam/wiki) you can see your lasercutter bed as an image inside VisiCut and use it for positioning your objects. If setup correctly, the precision is within some millimeters.
 
 
 ## Laserscript
 See: https://github.com/t-oster/VisiCut/wiki/LaserScript
 
-## Filetypes
-Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), ...
+
+# Configuration
+
+## Importing and exporting settings
+
+TODO 
+
+See also [[How-to-add-default-settings-for-your-lab]]
 
 ## Lasercutter properties
+These properties are often specific to the device type that you use.
+
 **Additional space per Raster line**: How much the laserhead overshoots the drawing so it can accelerate and deaccelerate. This makes sure the laser doesn't engrave deeper towards the edges because of speed differences. 
+
 **Debug output file**: If you fill in a filename here VisiCut will create a text file with the code that's send to the lasercutter. This file is placed next to the Visicut.jar file. In the case of OS X you'll find in by right clicking on the application and selecting _Show Package contents_. Then you'l find it in _Contents/Resources/Java_.
