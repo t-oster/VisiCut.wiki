@@ -50,3 +50,11 @@ If you have this setup and want to start developing, always update to the latest
 * Do the same with the VisiCut project (but use 'https://github.com/t-oster/VisiCut.git' instead).
 
 If you want to develop and publish a fix or a feature, read [submit a fix or feature](https://github.com/t-oster/VisiCut/wiki/submit-a-fix-or-feature)
+
+# Distribution
+To create distribute files for the different platforms run `distribute.sh`
+```
+cd distribute; ./distribute.sh
+```
+(answer "n" for all packages you don't need like windows etc.)
+To view compile errors you need to run `make` manually, in the main folder.
