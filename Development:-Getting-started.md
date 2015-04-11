@@ -57,4 +57,5 @@ To create distribute files for the different platforms run `distribute.sh`
 cd distribute; ./distribute.sh
 ```
 (answer "n" for all packages you don't need like windows etc.)
+
 To view compile errors you need to run `make` manually, in the main folder.
