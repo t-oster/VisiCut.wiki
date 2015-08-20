@@ -82,6 +82,8 @@ See: https://github.com/t-oster/VisiCut/wiki/LaserScript
 
 ## Importing and exporting settings
 
+The settings are stored in a `.visicut` folder in your home directory (`~/.visicut` for Linux/Mac, `%USERPROFILE%\.visicut` for Windows). 
+
 TODO 
 
 See also [[How-to-add-default-settings-for-your-lab]]
