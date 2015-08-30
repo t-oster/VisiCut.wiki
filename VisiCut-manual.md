@@ -73,6 +73,7 @@ TODO (but it should be easy to understand without documentation)
 
 With [VisiCam](https://github.com/t-oster/VisiCam/wiki) you can see your lasercutter bed as an image inside VisiCut and use it for positioning your objects. If setup correctly, the precision is within some millimeters.
 
+VisiCut fetches the image via network from a HTTP server (VisiCam). The server address can be configured in the lasercutter settings, where you can also find a button for auto-detection. The VisiCam server runs on a normal Linux computer and fetches the image from a USB webcam. You can also use the Raspberry Pi 2 with its camera module.
 
 ## Laserscript
 See: https://github.com/t-oster/VisiCut/wiki/LaserScript
