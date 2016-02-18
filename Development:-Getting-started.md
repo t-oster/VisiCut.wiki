@@ -14,7 +14,7 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 
 If you want to build the installer, Debian/Ubuntu is recommended because you can generate the packages for all other operating systems from there.
 
-If you want to change the GUI, some parts are created with an old UI-Editor-Version of NetBeans, which means that you have to use NetBeans <= 7.0.1 (<http://netbeans.org/downloads/7.0.1/index.html>) to change those. However we are continuing to change those to newer Version, so first try to open it with a more recent version. If you just change code, which is no UI-Form, you do not need the old version.
+If you want to change the GUI, some parts are created using the Swing GUI Form Editor which was taken out of NetBeans after version 7.0.1. Either install the earlier version (<http://netbeans.org/downloads/7.0.1/index.html>) or you can download the Form Editor as a plugin which works with the latest versions perfectly: <http://plugins.netbeans.org/plugin/43853/swing-application-framework-support>. If you're only changing non-UI code, you don't need this; but please use it instead of manually editing the UI code otherwise you'll desynchronize the code and the form XML which is painful to fix.
 
 ## Initial setup
 * Open up a terminal (git bash on windows)
