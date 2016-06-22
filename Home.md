@@ -17,6 +17,7 @@ Feel free to enrich this wiki with your knowledge.
 * [Repository Structure](https://github.com/t-oster/VisiCut/wiki/Repository-Structure)
 * [PLF format](https://github.com/t-oster/VisiCut/wiki/PLF-format)
 * [LAOS Laser driver](https://github.com/t-oster/VisiCut/wiki/LAOS-Laser-driver)
+* [Developing a VisiCut Lasercutter driver](https://github.com/t-oster/VisiCut/wiki/Developing-a-new-Lasercutter-Driver)
 
 ## For Testers (hot stuff)
 * [Parametric SVG](https://github.com/t-oster/VisiCut/wiki/Parametric-SVG)
