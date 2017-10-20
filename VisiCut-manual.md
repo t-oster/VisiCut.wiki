@@ -38,7 +38,7 @@ The operations like cut, engrave, etc. are not fixed, but you can edit them and 
 
 The default laserprofiles are:
 
-**Cut**: Cutting through the materials.  
+**Cut**: Cutting through the materials.  Vectors are sorted by a chosen [[sorting strategy|Documentation:-Sorting-strategies]].   
 **Mark**: Leaving markings on materials by cutting with less power or more speed.   
 **Engrave**: Take a bitmap and "dither" it to black or white pixels (using different algorithms with different results: [Dithering algorithms](http://de.wikipedia.org/w/index.php?title=Datei:Dithering_algorithms.png&filetimestamp=20060805115053))  
 Then make a raster job where every black pixel is "laser-on" and every white pixel is "laser-off"  
