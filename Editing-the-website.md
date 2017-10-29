@@ -15,4 +15,4 @@ I would recommend to clone this into a new repository, since it has nothing in c
 
 # Wiki
 
-The **Wiki** https://github.com/t-oster/VisiCut/wiki/ can be directly edited with the "Edit" button.
+The **Wiki** https://github.com/t-oster/VisiCut/wiki/ can be directly edited with the "Edit" button on every page.
