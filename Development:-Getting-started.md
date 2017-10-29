@@ -8,7 +8,7 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 * Windows:
   * Java SE Development Kit 8: <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
   * NetBeans (Java SE): <http://netbeans.org/downloads/> 
-  * Git: <https://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git>
+  * Git: <https://git-scm.com/download/win>
   * if you want to build the .exe installer, you also need NSIS <http://nsis.sourceforge.net/Download>
 * OS X: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <http://git-scm.com/downloads>.
 
