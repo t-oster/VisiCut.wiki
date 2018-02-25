@@ -63,8 +63,23 @@ Some settings are only available on certain lasercutters.
 
 ## Positioning, resizing and rotating
 
-TODO (but it should be easy to understand without documentation)
+Use the **Preview Window** to graphically move, rotate and resize your job. It should be pretty self-explanatory (such as in Inkscape or Corel Draw): Click on the laser job (drawing) to select it, click again to toggle between move and rotate. Drag to move/rotate, or click on any measurement to edit it.
 
+The same is possible with the **Position** tab.
+
+**X/Y** is the distance between the machine origin point (top left corner of the machine bed, if not configured differently) and the reference point your drawing. 
+
+The "**reference point**" control allows to choose which point of your drawing is used for the X/Y settings, e.g., if you want to place the drawing's _center_ at a specific point and not the drawing's top-left edge.
+(This is not the "startpoint" -- also called "Origin" in other lasercutting software. See below for that).
+
+### Setting the start point (Origin)
+
+The recommended usage of VisiCut is to have your lasercutter referenced to the machine bed, so that the VisiCut preview panel corresponds to your machine bed. This is strictly required if you use a camera image.
+
+However, certain lasers also support setting a different origin, usually by manually moving the machine to a certain point and setting it as the new origin (Epilog Zing: Press X/Y Off, move to desired origin, press GO). If nothing is changed in VisiCut, this origin point will then correspond to the zero point of your preview window (typically top-left, see the ruler labels). To set another point in the drawing as zero point, do the following:
+
+- Make sure your drawing is **not** selected in the preview panel (click somewhere beside your drawing, such as in the area below). 
+- Right-click and choose "set startpoint"
 
 # Advanced usage
 
