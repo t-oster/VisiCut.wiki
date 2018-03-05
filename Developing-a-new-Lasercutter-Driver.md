@@ -2,7 +2,7 @@ First, you should set up your environment like described in https://github.com/t
 
 Then you should read the example driver code in order to understand what steps are needed:
 
-https://github.com/t-oster/LibLaserCut/blob/develop/src/com/t_oster/liblasercut/drivers/SampleDriver.java
+https://github.com/t-oster/LibLaserCut/blob/master/src/com/t_oster/liblasercut/drivers/SampleDriver.java
 
 The general steps to write your own driver are:
 - Find out the Connection type of your Lasercutter (Serial,USB,Ethernet). Ethernet es the easiest to implement and to sniff (for protocol identification)
