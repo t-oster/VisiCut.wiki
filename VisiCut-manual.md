@@ -1,4 +1,4 @@
-This manual needs work, please contribute if you can. 
+This manual needs work, please contribute if you can. ("Edit" button on the top right of this page)
 
 If you find that VisiCut does not do what it should, please create an [Issue](https://github.com/t-oster/VisiCut/issues) instead of documenting the workaround here, as this will only cause confusion and will quickly be outdated.
 
@@ -106,6 +106,8 @@ See also [[How-to-add-default-settings-for-your-lab]]
 
 ## Lasercutter properties
 These properties are often specific to the device type that you use.
+
+**IP and Port**: If you get Timeout or other errors, please make sure you can ping your lasercutter. The standard port should be correct, you can test it a port scanner like nmap. For Epilog laser devices, USB is not supported, and due to firmware limitations you have to unplug the machine's USB port and switch it off and on again before the Ethernet port will work.
 
 **Additional space per Raster line**: How much the laserhead overshoots the drawing so it can accelerate and deaccelerate. This makes sure the laser doesn't engrave deeper towards the edges because of speed differences. 
 
