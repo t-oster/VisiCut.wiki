@@ -112,3 +112,21 @@ These properties are often specific to the device type that you use.
 **Additional space per Raster line**: How much the laserhead overshoots the drawing so it can accelerate and deaccelerate. This makes sure the laser doesn't engrave deeper towards the edges because of speed differences. 
 
 **Debug output file**: If you fill in a filename here VisiCut will create a text file with the code that's send to the lasercutter. This file is placed next to the Visicut.jar file. In the case of OS X you'll find in by right clicking on the application and selecting _Show Package contents_. Then you'l find it in _Contents/Resources/Java_.
+
+##Usage with a Mac##
+0. You need to have administrative privileges on the computer you're working on to set this up (but shouldn't need them after the initial set-up.)
+1. Use the Platform independent ZIP.
+2. Unzip and move folder to Applications folder.
+3. Open folder and ctrl-click the .MacOS file.
+4. Choose Get Info and U=use the Open With drop down to select Other.
+6. Switch to All Applications and choose Terminal from the Utilities folder.
+7. Close the Get Info window.
+8. Double-click Visicut.MacOS to open VisiCut. The first time, you will get a warning about it being unsigned. Go to System Preferences and then to Security. There will be a note there about VisiCut. Tell the computer (twice) that it’s ok to run this and then close System Preferences.
+9. Assuming you're using a Mac laptop and thus have no ethernet port, get a USB to ethernet adapter and plug it into one of your USB ports.
+10. Open System Preferences and select Network.
+11. Select AppleU...Adapter.
+12. Set ConfigureIPv4:to Manually.
+13. Set IP Address: to *almost* the same as your laser cutter but make it one or two off in the last set in the dotted quad (so if your laser cutter has the default 192.168.3.4, you could use 192.168.3.3) Your computer must have a dif-
+ferent address from the laser cutter but the two need to be in the same part of the network.
+14. Set Subnet Mask:to 255.255.0.0.
+15. Click Apply.
