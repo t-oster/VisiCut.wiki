@@ -25,8 +25,10 @@ TODO document the illustrator extension
 ## Material
 
 For each combination of material and thickness, different laser settings (speed and power) are stored for each laserprofile (cut, engrave, etc.).
+
 ## Mapping
-The mapping determines which objects are cut, engraved or ignored.
+The mapping determines which objects are cut, marked, engraved or ignored.
+
 
 It is easiest to map by color, e.g. cut red objects, ignore blue ones and engrave the rest.
 
@@ -34,7 +36,7 @@ TODO
 
 ## Laserprofiles
 
-The operations like cut, engrave, etc. are not fixed, but you can edit them and create custom ones. For example if you cut with too low power, you just mark the material.
+The operations like cut, engrave, etc. are not fixed. You can edit them and create custom ones. For example if you cut with too low power, you just mark the material.
 
 The default laserprofiles are:
 
@@ -56,9 +58,9 @@ Some settings are only available on certain lasercutters.
 
 **Power**: Which percentage of max power should be used.   
 **Speed**: Which percentage of max speed should be used.   
-**Focus**: Focus of the laserbeam. Focus is counted from the top of the material, highter numbers mean greater distance between focus lens and object. Focus -1 means that the focus is inside the material, 1mm below the surface. 
-**Frequency**: TODO
-**Ventilation**: Whether the Lasercutter should ventilate. 
+**Focus**: Focus of the laserbeam. Focus is counted from the top of the material, higher numbers mean greater distance between focus lens and object. Focus -1 means that the focus is inside the material, 1mm below the surface.
+**Frequency**: Use low values (500) for flamable materials (wood), higher values (5000) for acrylic.
+**Ventilation**: TODO, Whether the Lasercutter should ventilate. 
 **Purge**: TODO
 
 ## Positioning, resizing and rotating
