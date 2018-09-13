@@ -14,7 +14,11 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 
 If you want to build the installer, Debian/Ubuntu is recommended because you can generate the packages for all other operating systems from there.
 
-If you want to change the GUI, some parts are created using the Swing GUI Form Editor which was taken out of NetBeans after version 7.0.1. Either install the earlier version (<http://netbeans.org/downloads/7.0.1/index.html>) or you can download the Form Editor as a plugin which works with the latest versions perfectly: <http://plugins.netbeans.org/plugin/43853/swing-application-framework-support>. If you're only changing non-UI code, you don't need this; but please use it instead of manually editing the UI code otherwise you'll desynchronize the code and the form XML which is painful to fix.
+### Editing the Graphical User Interface layout
+If you want to change the GUI layout, some parts are created using the Swing GUI Form Editor which was removed from NetBeans after version 7.0.1. Because this old version (<http://netbeans.org/downloads/7.0.1/index.html>) may have problems with Java 8, we suggest that you use Netbeans 8.1 (or possibly newer) and download the Form Editor as a plugin from here: <http://plugins.netbeans.org/plugin/43853/swing-application-framework-support>.
+To install the plugin, open Netbeans and click on Tools - Plugins - Downloaded - click "Add plugins...", open the file and then click Install.
+Uninstallation is unfortunately only possible by removing your netbeans folder (Linux: ~/.netbeans/)
+ If you're only changing non-UI code, you don't need this; but please use it instead of manually editing the UI code otherwise you'll desynchronize the code and the form XML which is painful to fix.
 
 ## Initial setup
 * Open up a terminal (git bash on windows)
@@ -47,7 +51,7 @@ If you have this setup and want to start developing, always update to the latest
 # Updating to the latest version
 * In NetBeans, right-click on the LibLaserCut-project and select Git->Remote->Pull from Upstream
  * If there is no Pull from upstream, use Pull... and use this URL: 'https://github.com/t-oster/LibLaserCut.git'. Select the branch "develop"
-* Do the same with the VisiCut project (but use 'https://github.com/t-oster/VisiCut.git' instead).
+* Do the same with the VisiCut project (but use 'https://github.com/t-oster/VisiCut.git' and the branch "master" instead).
 
 If you want to develop and publish a fix or a feature, read [submit a fix or feature](https://github.com/t-oster/VisiCut/wiki/submit-a-fix-or-feature)
 
