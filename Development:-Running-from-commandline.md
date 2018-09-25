@@ -1,3 +1,5 @@
+To see the debug output of visicut, you need to run it from the commandline.
+
 # Windows
 ## normal installation
 since 1.8-51:
