@@ -32,4 +32,4 @@ since 1.8-51:
 ## platform-independent ZIP
 * Click the Finder icon in your dock, then Go, then Utilities, then double-click on Terminal.
 * change to the directory that `visicut.jar` lives in, e.g. `cd ~/Documents` for your documents folder , press enter
-* type `./VisiCut.Mac`, press enter
+* type `./VisiCut.MacOS`, press enter
