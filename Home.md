@@ -12,6 +12,7 @@ Feel free to enrich this wiki with your knowledge.
 * [How to add default settings for your lab](https://github.com/t-oster/VisiCut/wiki/How-to-add-default-settings-for-your-lab)
 
 ## For Developers
+* [Running VisiCut from the commandline](https://github.com/t-oster/VisiCut/wiki/Development:-Running-from-commandline)
 * [Getting Started](https://github.com/t-oster/VisiCut/wiki/Development:-Getting-started)
 * [Submit a Fix or Feature](https://github.com/t-oster/VisiCut/wiki/submit-a-fix-or-feature)
 * [Repository Structure](https://github.com/t-oster/VisiCut/wiki/Repository-Structure)
