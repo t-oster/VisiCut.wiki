@@ -88,9 +88,38 @@ However, certain lasers also support setting a different origin, usually by manu
 
 ## Using a camera
 
-With [VisiCam](https://github.com/t-oster/VisiCam/wiki) you can see your lasercutter bed as an image inside VisiCut and use it for positioning your objects. If setup correctly, the precision is within some millimeters.
+With VisiCam you can see your lasercutter bed as an image inside VisiCut and use it for positioning your objects. If setup correctly, the precision is within some millimeters. See the [VisiCam Wiki](https://github.com/t-oster/VisiCam/wiki) for installation and usage instructions.
 
 VisiCut fetches the image via network from a HTTP server (VisiCam). The server address can be configured in the lasercutter settings, where you can also find a button for auto-detection. The VisiCam server runs on a normal Linux computer and fetches the image from a USB webcam. You can also use the Raspberry Pi 2 with its camera module.
+
+As an alternative to VisiCam, you can also use any IP camera that supports HTTP and JPEG. However, VisiCam has the benefit of automatic perspective correction, so that you don't need to re-calibrate if your lasercutter or camera has moved.
+
+### Camera calibration
+
+The camera needs to be calibrated so that VisiCut knows which pixel in the camera image corresponds to which position on the lasercutter bed. ![example](http://fablabamersfoort.nl/fotos/var/albums/20%20Nov%202013/visicam-about2.png?m=1385413507)
+
+Preparation:
+- Set up the Camera URL for your lasercutter in _Preferences -> Manage Lasercutters -> Edit_. Use the _Search_ button to automatically find a VisiCam server, or manually enter the URL like `http://10.1.2.3:8080/image`). If you open this URL with a web browser, you should see a (JPEG or PNG) image of the laser bed, for example [this](https://raw.githubusercontent.com/t-oster/VisiCam/master/test/dummy1.jpg).
+- You need one sheet of material that covers your whole laser bed, for example a large sheet of paper. In the following, calibration marks will be cut into this material.
+- Make sure you can cut this material with VisiCut and your lasercutter. Better use another small sheet of material for that.
+
+Calibrating the camera:
+- Load a sheet of material that covers the whole laser bed.
+- Select this material in VisiCut. The material settings you have selected now will be used for the following calibration job.
+- Open the lasercutter lid.
+- Options -> Calibrate Camera
+- Choose the profile for the calibration job, usually "cut". This should be the profile you tested before.
+- Number of calibration points: 4 is recommended, a larger number may be slightly more precise.
+- Click on _Send calibration job_.
+- Run the job on the lasercutter. It will cut four calibration marks that look like crosses with a number below.
+- Open the lasercutter lid. Do not move the material!
+- Click on _Update the photo_. You should now see the result of the calibration job.
+- Using the mouse, drag each red cross to the corresponding calibration point in the photo. Make sure that the numbers match (1-4 dashes below the cross).
+- Press OK.
+- Test your settings: If you cut a rectangle somewhere, it should match the photo within a few millimeters.
+
+TODO: Please test these instructions and some screenshots where it is helpful.
+
 
 ## Laserscript
 See: https://github.com/t-oster/VisiCut/wiki/LaserScript
