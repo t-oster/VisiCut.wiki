@@ -48,6 +48,21 @@ Create a alert like message for debugging purposes. E.g.:
 ```javascript
 echo("somevalue: "+somevalue);
 ```
+## Prompting for user input
+
+To ask for user input, use `prompt(question, defaultAnswer)`. For numbers, there is a corresponding `promptFloat(question, defaultAnswer)` function.
+ 
+```
+myString = prompt("What's your name", "<your name>");
+myNumber = promptFloat("What's your favourite number", 123.45);
+```
+
+The default value will be used if the user clicks "cancel" or, for `promptFloat` enters something which is not a number.
+
+### Limitations
+- If you execute a job, all prompts will be asked again.
+- `promptFloat` is not locale-aware: Numbers always need to be entered with `.` as separator, even if e.g. `1.2` would in German be written as `1,2`.
+
 ## Sandbox
 For security reasons you can only use a subset of Java. The Math class is accessible, so you do for example:
 ```javascript
