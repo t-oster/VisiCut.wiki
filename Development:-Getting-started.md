@@ -19,6 +19,7 @@ If you want to change the GUI layout, some parts are created using the Swing GUI
 To install the plugin, open Netbeans and click on Tools - Plugins - Downloaded - click "Add plugins...", open the file and then click Install.
 Uninstallation is unfortunately only possible by removing your netbeans folder (Linux: ~/.netbeans/)
  If you're only changing non-UI code, you don't need this; but please use it instead of manually editing the UI code otherwise you'll desynchronize the code and the form XML which is painful to fix.
+You also need https://github.com/emilianbold/nb-apache-form-binding/releases/tag/emi-1.0 for the beansbinding menu in the UI editor.
 
 ## Initial setup
 * Open up a terminal (git bash on windows)
