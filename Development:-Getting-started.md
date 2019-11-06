@@ -6,10 +6,12 @@ This is a guide for people who want to start contributing to VisiCut as a develo
   * needed: ```sudo apt-get install netbeans git```
   * optional: ```sudo apt-get install ant fakeroot checkinstall nsis inkscape```
 * Windows:
-  * Java SE Development Kit 8: <http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html>
-  * NetBeans (Java SE): <http://netbeans.org/downloads/> 
+  * OpenJDK11, e.g., from AdoptOpenJDK <https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot> ,
+make sure to enable „Configure JAVA_HOME“ in the setup
+  * NetBeans 11 or newer <https://netbeans.apache.org/download/>
   * Git: <https://git-scm.com/download/win>
   * if you want to build the .exe installer, you also need NSIS <http://nsis.sourceforge.net/Download>
+  * Or, using chocolatey.org, choco install adoptopenjdk11 tortoisegit apache-netbeans.portable nsis.install
 * OS X: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <http://git-scm.com/downloads>.
 
 If you want to build the installer, Debian/Ubuntu is recommended because you can generate the packages for all other operating systems from there.
@@ -22,6 +24,7 @@ Uninstallation is unfortunately only possible by removing your netbeans folder (
 You also need https://github.com/emilianbold/nb-apache-form-binding/releases/tag/emi-1.0 for the beansbinding menu in the UI editor.
 
 ## Initial setup
+### using the commandline
 * Open up a terminal (git bash on windows)
 * cd to a folder, where you want to have the VisiCut sources e.g.:
 ```bash
@@ -48,7 +51,26 @@ git submodule update
 
 Congratulations. You should now have the latest Visicut version.
 
-If you have this setup and want to start developing, always update to the latest develop-version first:
+If you have this setup and want to start developing, always update to the latest develop-version first, see later.
+
+## using NetBeans
+NetBeans – Teams – Git – Clone - https://github.com/t-oster/VisiCut/
+
+„Do you want to initialize submodules?“ → Yes
+
+Open Projects – select VisiCut and LibLaserCut – Open
+
+If it shows "Problems detected in Project": Resolve Problems – „JDK 1.8 not found“ – Resolve – use existing Java: JDK11
+
+Switch to Projects tab
+
+Select VisiCut
+
+Edit files, e.g. VisiCut – Source Packages – com.t_oster-VisiCut.gui.VisiCutApp.java
+
+To run, select the VisiCut (not „LibLaserCut“) project and then select „Run – Run Project“. For debugging, use  „Debug – Debug Project“ instead. Compilation may take some minutes for the first time. Click on specific source line to add a breakpoint.
+
+
 # Updating to the latest version
 * In NetBeans, right-click on the LibLaserCut-project and select Git->Remote->Pull from Upstream
  * If there is no Pull from upstream, use Pull... and use this URL: 'https://github.com/t-oster/LibLaserCut.git'. Select the branch "develop"
