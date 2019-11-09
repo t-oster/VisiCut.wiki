@@ -5,14 +5,15 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 * Debian/Ubuntu:
   * needed: ```sudo apt-get install netbeans git```
   * optional: ```sudo apt-get install ant fakeroot checkinstall nsis inkscape```
+  * Note that NetBeans is not available on Debian 10 (Buster), but can be downloaded from <https://netbeans.apache.org/download/>.
 * Windows:
   * OpenJDK11, e.g., from AdoptOpenJDK <https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot> ,
 make sure to enable „Configure JAVA_HOME“ in the setup
-  * NetBeans 11 or newer <https://netbeans.apache.org/download/>
+  * NetBeans 10 or newer <https://netbeans.apache.org/download/>
   * Git: <https://git-scm.com/download/win>
   * if you want to build the .exe installer, you also need NSIS <http://nsis.sourceforge.net/Download>
   * Or, using chocolatey.org, choco install adoptopenjdk11 tortoisegit apache-netbeans.portable nsis.install
-* OS X: Get NetBeans (Java SE) here: <http://netbeans.org/downloads/> and Git here: <http://git-scm.com/downloads>.
+* OS X: Get NetBeans (Java SE) here: <https://netbeans.apache.org/download/> and Git here: <http://git-scm.com/downloads>.
 
 If you want to build the installer, Debian/Ubuntu is recommended because you can generate the packages for all other operating systems from there.
 
