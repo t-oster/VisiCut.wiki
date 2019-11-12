@@ -69,7 +69,16 @@ Select VisiCut
 
 Edit files, e.g. VisiCut – Source Packages – com.t_oster-VisiCut.gui.VisiCutApp.java
 
-To run, select the VisiCut (not „LibLaserCut“) project and then select „Run – Run Project“. For debugging, use  „Debug – Debug Project“ instead. Compilation may take some minutes for the first time. Click on specific source line to add a breakpoint.
+# Compiling and running
+
+## Commandline
+Run `make run` to compile and run VisiCut. LibLaserCut is compiled automatically. 
+
+Run `make` to only compile without running, and `make clean` to remove all built files.
+
+## NetBeans
+To compile and run, select the VisiCut (not „LibLaserCut“) project and then select „Run – Run Project“. For debugging, use  „Debug – Debug Project“ instead. Compilation may take some minutes for the first time. Click on specific source line to add a breakpoint.
+
 
 
 # Updating to the latest version
