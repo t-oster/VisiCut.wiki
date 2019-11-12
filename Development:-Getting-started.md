@@ -45,7 +45,7 @@ git submodule update
 * Open up NetBeans
 * Open the LibLaserCut project, then the VisiCut project:
  * File->Open Project
-  * select the path where you cloned the VisiCut repository, expand it and select the subfolder "lib/LibLaserCut"
+  * select the path where you cloned the VisiCut repository, expand it and select the subfolder "LibLaserCut"
  * Hit 'Clean and Build'
  * File->Open Project
   * now select the VisiCut path
