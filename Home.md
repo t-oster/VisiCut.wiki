@@ -4,6 +4,7 @@ Feel free to enrich this wiki with your knowledge.
 ## For Users
 * [Manual](https://github.com/t-oster/VisiCut/wiki/VisiCut-manual)
 * [FAQ](https://github.com/t-oster/VisiCut/wiki/FAQ)
+* [Supported Lasercutters and Devices](https://github.com/t-oster/VisiCut/wiki/Supported-Hardware)
 * [Sorting Strategies](https://github.com/t-oster/VisiCut/wiki/Documentation:-Sorting-strategies)
 * [Laser Script](https://github.com/t-oster/VisiCut/wiki/LaserScript)
  * [Laser Script Test Pattern](https://github.com/t-oster/VisiCut/wiki/LaserScript:-Test-pattern)
