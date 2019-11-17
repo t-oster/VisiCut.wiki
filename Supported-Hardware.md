@@ -2,20 +2,20 @@ This page lists lasercutters and other devices supported by VisiCut (via LibLase
 
 # Well-Tested
 The following machines work fine in daily use by a FabLab/Makerspace/Hackerspace. Example settings are available in VisiCut by choosing `Options -> Settings -> Download Recommended Settings ...` and then selecting the lab.
-* _Manufacturer and Model: Example Lab Country, City: Name_
-* Epilog Helix: TODO
-* Epilog Mini: TODO
-* Epilog Zing 16 (Zing 4030): Germany, Nuremberg: Fab Lab Region Nürnberg, e.V.
-* Epilog Zing 24 (Zing 6030): Germany, Erlangen: FAU FabLab
-* LAOS board (www.laoslaser.org): TODO
-* SmoothieBoard (www.smoothieware.org): TODO
-* K40: TODO
-* LTT iLaser 4000: Germany, Erlangen, FAU FabLab
-* LaserGRBL or similar G-Code based: TODO
+* _Manufacturer and Model (Connection type): Example Lab Country, City: Name_
+* Epilog Helix (Ethernet, not USB): TODO
+* Epilog Mini (Ethernet, not USB): TODO
+* Epilog Zing 16 = Zing 4030 (Ethernet, not USB): Germany, Nuremberg: Fab Lab Region Nürnberg, e.V.
+* Epilog Zing 24 = Zing 6030 (Ethernet, not USB): Germany, Erlangen: FAU FabLab
+* [LAOS board](www.laoslaser.org): TODO
+* [Smoothieware](www.smoothieware.org) SmoothieBoard (Ethernet): TODO
+* K40 (USB): TODO
+* LTT iLaser 4000 (Ethernet via print server): Germany, Erlangen, FAU FabLab
+* LaserGRBL or similar G-Code based (USB/Serial): TODO
 the current LAOS board. (www.laoslaser.org), the SmoothieBoard (www.smoothieware.org), K40, generic GRBL based boards, and some untested work-in-progress drivers like the Roland iModela and the Lasersaur.
 
 # Experimental or Untested
-* HPGL-based plotters ("GoldCutHPGL" driver)
+* HPGL-based plotters: "GoldCutHPGL" driver
 * Roland iModela CNC mill
 * Lasersaur
 * LTT iLaser 3000 / ILS / VLS: should work with the iLaser 4000 driver
