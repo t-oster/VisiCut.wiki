@@ -12,7 +12,6 @@ The following machines work fine in daily use by a FabLab/Makerspace/Hackerspace
 * K40 (USB): TODO
 * LTT iLaser 4000 (Ethernet via print server): Germany, Erlangen, FAU FabLab
 * LaserGRBL or similar G-Code based (USB/Serial): TODO
-the current LAOS board. (www.laoslaser.org), the SmoothieBoard (www.smoothieware.org), K40, generic GRBL based boards, and some untested work-in-progress drivers like the Roland iModela and the Lasersaur.
 
 # Experimental or Untested
 * HPGL-based plotters: "GoldCutHPGL" driver
