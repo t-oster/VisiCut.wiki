@@ -65,6 +65,10 @@ If it shows "Problems detected in Project": Resolve Problems – „JDK 1.8 not 
 
 Switch to Projects tab
 
+Select Liblasercut first, right click on project, choose `Clean and Build`
+
+To solve some dependencies run `mvn initialize` in a shell at the Visicut projects folder (default `~/NetBeansProjects/VisiCut`)
+
 Select VisiCut
 
 Edit files, e.g. VisiCut – Source Packages – com.t_oster-VisiCut.gui.VisiCutApp.java
