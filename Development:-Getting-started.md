@@ -67,9 +67,12 @@ Switch to Projects tab
 
 Select Liblasercut first, right click on project, choose `Clean and Build`
 
-To solve some dependencies run `mvn initialize` in a shell at the Visicut projects folder (default `~/NetBeansProjects/VisiCut`)
-
 Select VisiCut
+
+To solve some dependencies right click `pom.xml` in `Project Files` and select `Run Maven`->`Goals`.
+Type `initialize` as the goal and click `OK`.
+
+As an alternative run `mvn initialize` in a shell at the Visicut projects folder (default `~/NetBeansProjects/VisiCut`).
 
 Edit files, e.g. VisiCut – Source Packages – com.t_oster-VisiCut.gui.VisiCutApp.java
 
