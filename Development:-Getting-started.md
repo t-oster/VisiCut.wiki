@@ -18,11 +18,13 @@ make sure to enable „Configure JAVA_HOME“ in the setup
 If you want to build the installer, Debian/Ubuntu is recommended because you can generate the packages for all other operating systems from there.
 
 ### Editing the Graphical User Interface layout
-If you want to change the GUI layout, some parts are created using the Swing GUI Form Editor which was removed from NetBeans after version 7.0.1. Because this old version (<http://netbeans.org/downloads/7.0.1/index.html>) may have problems with Java 8, we suggest that you use Netbeans 8.1 (or possibly newer) and download the Form Editor as a plugin from here: <http://plugins.netbeans.org/plugin/43853/swing-application-framework-support>.
-To install the plugin, open Netbeans and click on Tools - Plugins - Downloaded - click "Add plugins...", open the file and then click Install.
-Uninstallation is unfortunately only possible by removing your netbeans folder (Linux: ~/.netbeans/)
- If you're only changing non-UI code, you don't need this; but please use it instead of manually editing the UI code otherwise you'll desynchronize the code and the form XML which is painful to fix.
-You also need https://github.com/emilianbold/nb-apache-form-binding/releases/tag/emi-1.0 for the beansbinding menu in the UI editor.
+If you want to change the GUI layout (add or change interface elements), some parts are created using the Swing GUI Form Editor which was removed from NetBeans after version 7.0.1. Because this old version (<http://netbeans.org/downloads/7.0.1/index.html>) has problems with Java 11, we suggest that you use Netbeans 11.2 (or possibly newer) and download the following two plugins:
+- Form Editor: <http://plugins.netbeans.org/plugin/43853/swing-application-framework-support>
+- Beansbinding Support for Form Editor: <https://github.com/emilianbold/nb-apache-form-binding/releases/tag/emi-1.0>
+To install the plugins, open Netbeans and click on Tools - Plugins - Downloaded - click "Add plugins...", open the file and then click Install.
+Uninstallation is unfortunately only possible by removing your netbeans folder (Linux: ~/.netbeans/).
+ If you're only changing non-UI code, you don't need this; but please use it instead of manually editing the auto-generated UI code. Otherwise you'll desynchronize the code and the form XML which is painful to fix. In the Netbeans text editor, the auto-generated code parts are grayed out so you can't accidentally modify them.
+
 
 ## Initial setup
 ### using the commandline
