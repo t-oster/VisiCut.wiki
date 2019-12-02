@@ -64,11 +64,11 @@ The default value will be used if the user clicks "cancel" or, for `promptFloat`
 - `promptFloat` is not locale-aware: Numbers always need to be entered with `.` as separator, even if e.g. `1.2` would in German be written as `1,2`.
 
 ## Sandbox
-For security reasons you can only use a subset of Java. The Math class is accessible, so you do for example:
+For security reasons you can only use a subset of JavaScript. The Math class is accessible, so you do for example:
 ```javascript
 var five = Math.abs(-5);
 ```
-It's posible to disable this limit in preferences. 
+It's possible to disable this limit in preferences. 
 
 ##Example
 ```javascript
