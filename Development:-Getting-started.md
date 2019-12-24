@@ -3,8 +3,9 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 # Setting up the environment
 ## Necessary software
 * Debian/Ubuntu:
-  * needed: ```sudo apt-get install netbeans git```
-  * optional: ```sudo apt-get install maven fakeroot checkinstall nsis inkscape librsvg2-bin```
+  * needed: ```sudo apt-get install git openjdk-11-jdk maven```
+  * recommended: ```sudo apt-get install netbeans```
+  * optional: ```sudo apt-get install fakeroot checkinstall nsis inkscape librsvg2-bin```
   * Note that NetBeans is not available on Debian 10 (Buster), but can be downloaded from <https://netbeans.apache.org/download/>.
 * Windows:
   * OpenJDK11, e.g., from AdoptOpenJDK <https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot> ,
