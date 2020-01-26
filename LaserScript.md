@@ -70,7 +70,7 @@ var five = Math.abs(-5);
 ```
 It's possible to disable this limit in preferences. 
 
-##Example
+## Example
 ```javascript
 var space      	= 5;
 var lineHeight 	= 5;
@@ -86,9 +86,9 @@ for (var i = 0; i < numLines; i++)
 	move(x+=space,0);
 }
 ```
-#LaserScripts
+# LaserScripts
 [LaserScript: Test pattern](https://github.com/t-oster/VisiCut/wiki/LaserScript:-Test-pattern)
 
-#Future
+# Future
 Go at it! Pull requests and suggestions are welcome!  
 Keep an eye on the [issue queue](https://github.com/t-oster/VisiCut/issues) for further developments. 
