@@ -20,7 +20,7 @@ The following machines work fine in daily use by a FabLab/Makerspace/Hackerspace
 * LTT iLaser 3000 / ILS / VLS: should work with the iLaser 4000 driver
 * See the [complete list of drivers in LibLaserCut](https://github.com/t-oster/LibLaserCut/tree/master/src/main/java/de/thomas_oster/liblasercut/drivers).
 
-If you have one of these machines, can confirm that everything works fine, and [can provide example settings](https://github.com/t-oster/VisiCut/wiki/How-to-add-default-settings-for-your-lab), feel free to move it to the "well-tested" category. If you find that something does not work, please [https://github.com/t-oster/VisiCut/issues](report the issue) instead of listing it here in the Wiki.
+If you have one of these machines, can confirm that everything works fine, and [can provide example settings](https://github.com/t-oster/VisiCut/wiki/How-to-add-default-settings-for-your-lab), feel free to move it to the "well-tested" category. If you find that something does not work, please [report the issue](https://github.com/t-oster/VisiCut/issues) instead of listing it here in the Wiki.
 
 # In development
 * RDWorks RUIDA: Bodor BCL 1309-XM, Thunderlaser Nova35 https://github.com/t-oster/VisiCut/issues/404
