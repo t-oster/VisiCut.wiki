@@ -5,8 +5,9 @@ This is a guide for people who want to start contributing to VisiCut as a develo
 * Debian/Ubuntu:
   * needed: ```sudo apt-get install git openjdk-11-jdk maven```
   * recommended: ```sudo apt-get install netbeans```
-  * optional: ```sudo apt-get install fakeroot checkinstall nsis inkscape librsvg2-bin```
+  * optional: ```sudo apt-get install fakeroot checkinstall nsis inkscape librsvg2-bin translate-toolkit```
   * Note that NetBeans is not available on Debian 10 (Buster), but can be downloaded from <https://netbeans.apache.org/download/>.
+  * `translate-toolkit` will make the `prop2po` and `po2prop` Tool available (they are useful for the translation)
 * Windows:
   * OpenJDK11, e.g., from AdoptOpenJDK <https://adoptopenjdk.net/releases.html?variant=openjdk11&jvmVariant=hotspot> ,
 make sure to enable „Configure JAVA_HOME“ in the setup
