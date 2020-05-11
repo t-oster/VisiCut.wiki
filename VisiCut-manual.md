@@ -90,6 +90,8 @@ However, certain lasers also support setting a different origin, usually by manu
 
 With VisiCam you can see your lasercutter bed as an image inside VisiCut and use it for positioning your objects. If setup correctly, the precision is within some millimeters. See the [VisiCam Wiki](https://github.com/t-oster/VisiCam/wiki) for installation and usage instructions.
 
+![Example of VisiCut and VisiCam: From preview to lasercut result](https://user-images.githubusercontent.com/1520891/81609096-8cefd100-93d7-11ea-9513-cd73999f7d44.png)
+
 VisiCut fetches the image via network from a HTTP server (VisiCam). The server address can be configured in the lasercutter settings, where you can also find a button for auto-detection. The VisiCam server runs on a normal Linux computer and fetches the image from a USB webcam. You can also use the Raspberry Pi 2 with its camera module.
 
 As an alternative to VisiCam, you can also use any IP camera that supports HTTP and JPEG. However, VisiCam has the benefit of automatic perspective correction, so that you don't need to re-calibrate if your lasercutter or camera has moved.
