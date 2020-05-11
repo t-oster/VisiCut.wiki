@@ -144,7 +144,7 @@ These properties are often specific to the device type that you use.
 
 **Additional space per Raster line**: How much the laserhead overshoots the drawing so it can accelerate and deaccelerate. This makes sure the laser doesn't engrave deeper towards the edges because of speed differences. 
 
-**Debug output file**: If you fill in a filename here VisiCut will create a text file with the code that's send to the lasercutter. This file is placed next to the Visicut.jar file. In the case of OS X you'll find in by right clicking on the application and selecting _Show Package contents_. Then you'l find it in _Contents/Resources/Java_.
+**Debug output file**: If you fill in a filename here VisiCut will create a text file with the code that's send to the lasercutter (or other data useful for developing, depending on the driver). This file will be placed in the same folder as the VisiCut installations, if you have the permissions. Otherwise you can specify an absolute path as `C:/Users/Myname/Desktop/visicutdebug.txt` on Windows or `/home/myname/visicutdebug.txt` on Linux.
 
 ## Usage with a Mac
 0. You need to have administrative privileges on the computer you're working on to set this up (but shouldn't need them after the initial set-up.)
