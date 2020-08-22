@@ -13,9 +13,11 @@ Please note that some files, especially svg, should better be opened from the In
 
 Especially when using inkscape, it is recommended to use the VisiCut extension instead of opening the svg file directly from VisiCut. The extension does some cleanup, converts text to path etc.
 
-In VisiCut, select Extras -> Install Inkscape extension... to install the extension to Inkscape. Then you can restart Inkscape, open a file, Extensions -> Lasercut -> Open with VisiCut.
+In VisiCut, select Extras -> Install Inkscape extension... to install the extension to Inkscape. Then restart Inkscape.
 
-After it you can find the VisiCut-extension in Inkscape in `Extensions > Lasercut-Path > Add to/ Open in VisiCut` If you have selected one or more objects, only these will be sent to VisiCut.
+After installing the VisiCut-extension you can find it in Inkscape in `Extensions > Lasercut-Path > Add to/ Open in VisiCut`. If you have selected one or more objects, only these will be sent to VisiCut.
+
+If the installation does not work, for example with Inkscape Portable, copy `daemonize.py`, `visicut.py`, `visicut_export.py`, `visicut.inx`, `visicut_export.inx` from the `share/inkscape_extension` folder of your VisiCut installation (or from https://github.com/t-oster/VisiCut/tree/master/tools/inkscape_extension) to the path shown in `Inkscape: Edit > Preferences > System: User extensions`.
 
 TODO document the illustrator extension
 
