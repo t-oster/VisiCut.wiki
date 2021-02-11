@@ -19,9 +19,11 @@ To keep the driver code maintainable, the following checklist is highly recommen
 - Try to avoid commented-out code, better delete it completely.
 - Avoid copying code from elsewhere. If you need to copy longer parts, please discuss if there is a possibility for refactoring and reusing.
 - `println()` statements for debugging should at least be commented out, and should be completely removed if they are not interesting. Currently, visicut does not use a special logging facility -- this can be improved in the future to have a special function for debug log messages.
+- Try saving and loading the device configuration with VisiCut. Add a laser device, save it, close VisiCut, open it again and see if the device works as expected.
 - Have a look at the resulting lasercutter XML file in $HOME/.visicut/devices and check that it does not contain "junk" variables, but only user-adjustable laser properties. It should not contain fixed constants (e.g. DPI_TO_MILLIMETERS conversion factor) or temporary variables (e.g., current position of the laser head). To fix this, change the variable definitions for the fields of your Laser device class:
   - Make constants `static final`
   - Make temporary variables `transient`
+  (Background information: VisiCut uses XStream to serialize the class to XML. XStream will ignore any `static final` or `transient` field.)
 - implement the saveJob() method so that "save to file" can be used for testing. Check if it works correctly by using VisiCut's "export laser code" menu entry and looking at the file.
   - Then, it is automatically checked that any future change to LibLaserCut will not break your laser driver or change its output for a simple test pattern (see [AllDriversTest](https://github.com/t-oster/LibLaserCut/blob/master/src/test/java/de/thomas_oster/liblasercut/drivers/AllDriversTest.java) ). Even if your device does not support reading from file, you can still write a simulated communication to the file so that it can be used for debugging.
 - Test your driver for all operations (cut, engrave, engrave3D) and non-standard DPI. For unsupported operations, ignore these and raise a warning message.
