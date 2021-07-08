@@ -21,6 +21,17 @@ If the installation does not work, for example with Inkscape Portable, copy `dae
 
 TODO document the illustrator extension
 
+## Affinity Designer
+Use the following settings in the SVG export:
+- 90 dpi
+- flatten transforms
+- set ViewBox disabled
+
+https://github.com/t-oster/VisiCut/issues/346
+
+## Corel Draw X8
+
+In the SVG export, set "form options = display attributes" (in German: "Formoptionen = Darstellungsattribute")
 
 # Lasercutting Basics
 
