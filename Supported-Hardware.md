@@ -16,6 +16,7 @@ The following machines work fine in daily use by a FabLab/Makerspace/Hackerspace
 # Experimental or Untested
 * HPGL-based plotters: "GoldCutHPGL" driver
 * Roland iModela CNC mill
+* K3/K5/K6
 * Lasersaur
 * LTT iLaser 3000 / ILS / VLS: should work with the iLaser 4000 driver
 * See the [complete list of drivers in LibLaserCut](https://github.com/t-oster/LibLaserCut/tree/master/src/main/java/de/thomas_oster/liblasercut/drivers).
