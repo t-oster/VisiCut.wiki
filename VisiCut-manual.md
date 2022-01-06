@@ -5,9 +5,9 @@ If you find that VisiCut does not do what it should, please create an [Issue](ht
 # Loading Files
 
 ## Directly in VisiCut
-Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), ...
+Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), JPG (only for engraving), ...
 
-Please note that some files, especially svg, should better be opened from the Inkscape extension, or must be created with special settings (see below: Export Settings).
+Please note that some files, especially svg, should better be opened from the Inkscape extension, or must be created with special settings (see below: [Application Settings](https://github.com/t-oster/VisiCut/wiki/VisiCut-manual/#application-settings-for-exporting-to-visicut)).
 
 ## Inkscape and Illustrator extensions
 
@@ -59,7 +59,6 @@ For each combination of material and thickness, different laser settings (speed 
 
 ## Mapping
 The mapping determines which objects are cut, marked, engraved or ignored.
-
 
 It is easiest to map by color, e.g. cut red objects, ignore blue ones and engrave the rest.
 
