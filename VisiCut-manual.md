@@ -7,7 +7,7 @@ If you find that VisiCut does not do what it should, please create an [Issue](ht
 ## Directly in VisiCut
 Visicut supports the following filetypes: svg, dxf, eps, ls (laserscript), ...
 
-Please note that some files, especially svg, should better be opened from the Inkscape extension.
+Please note that some files, especially svg, should better be opened from the Inkscape extension, or must be created with special settings (see below: Export Settings).
 
 ## Inkscape and Illustrator extensions
 
@@ -21,7 +21,9 @@ If the installation does not work, for example with Inkscape Portable, copy `dae
 
 TODO document the illustrator extension
 
-## Affinity Designer
+## Application Settings for Exporting to VisiCut
+
+### Affinity Designer
 Use the following settings in the SVG export:
 - 90 dpi
 - flatten transforms
@@ -29,9 +31,25 @@ Use the following settings in the SVG export:
 
 https://github.com/t-oster/VisiCut/issues/346
 
-## Corel Draw X8
+### Corel Draw X8
 
 In the SVG export, set "form options = display attributes" (in German: "Formoptionen = Darstellungsattribute")
+
+https://github.com/t-oster/VisiCut/issues/339
+
+If you map by color, it is best to use RGB colors.
+
+### Illustrator CC
+
+In the SVG export, set "CSS Properties = Style Attributes".
+
+https://github.com/t-oster/VisiCut/issues/631
+
+If you map by color, it is best to use RGB colors.
+
+### Rhino 3D 5.0
+
+Export as: DXF R12 Natural
 
 # Lasercutting Basics
 
