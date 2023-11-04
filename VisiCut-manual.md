@@ -157,6 +157,7 @@ Further recommendations:
 - Thick architect-style cardboard is well suited (Finnboard - German: Finnpappe). You can reuse the material by placing a Post-it sticky note over the engraved areas.
 - For large laser cutters, the camera resolution is not fine enough to see the calibration marks well. In this case, place colored Post-it sticky notes such that the corner is at the "cross" of the calibration mark. These stickers are easy to see on the camera image.
 
+
 ## Laserscript
 See: https://github.com/t-oster/VisiCut/wiki/LaserScript
 
