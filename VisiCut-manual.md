@@ -70,15 +70,15 @@ The operations like cut, engrave, etc. are not fixed. You can edit them and crea
 
 The default laserprofiles are:
 
-**Cut**: Cutting through the materials.  Vectors are sorted by a chosen [[sorting strategy|Documentation:-Sorting-strategies]].   
-**Mark**: Leaving markings on materials by cutting with less power or more speed.   
-**Engrave**: Take a bitmap and "dither" it to black or white pixels (using different algorithms with different results: [Dithering algorithms](http://de.wikipedia.org/w/index.php?title=Datei:Dithering_algorithms.png&filetimestamp=20060805115053))  
+* **Cut**: Cutting through the materials.  Vectors are sorted by a chosen [[sorting strategy|Documentation:-Sorting-strategies]].   
+* **Mark**: Leaving markings on materials by cutting with less power or more speed.   
+* **Engrave**: Take a bitmap and "dither" it to black or white pixels (using different algorithms with different results: [Dithering algorithms](http://de.wikipedia.org/w/index.php?title=Datei:Dithering_algorithms.png&filetimestamp=20060805115053))  
 Then make a raster job where every black pixel is "laser-on" and every white pixel is "laser-off"  
 Resolution: Resolution of conversion. Lower resolution makes bigger pixels and less vertical lines. Less vertical lines means you might see the actual lines and you cut less deep. See following image, top gradient was 500dpi, bottom 200dpi. 
 ![Effect of resolutions](http://www.fablabamersfoort.nl/downloads/visicut-resolutions.jpg)
 Using resolution of 100dpi, 200 dpi and 300 dpi (Floyd-Steinberg dithering algorithm):
 ![Effect of resolutions](http://www.fablabamersfoort.nl/downloads/visicut-resolutions2.jpg)
-**Engrave 3d**: Take a bitmap and convert it to GREYSCALE. Make a raster-job where every pixel is black=laser 100%, white laser=0% and all in between linearly interpolated.  
+* **Engrave 3d**: Take a bitmap and convert it to GREYSCALE. Make a raster-job where every pixel is black=laser 100%, white laser=0% and all in between linearly interpolated.  
 The LAOS firmware does not support engrave 3d by default (yet), there is only some old code, converting the raster to a vector job it also doesn't overshoot, making it cut deeper at the edges. I do not know if it works properly, because this mode is rarely used. The Epilog cutters however fully support engrave3d.
 
 ## Lasersettings  
@@ -86,12 +86,12 @@ You can adjust the settings of every laserprofile. Below are the properties. You
 
 Some settings are only available on certain lasercutters.
 
-**Power**: Which percentage of max power should be used.   
-**Speed**: Which percentage of max speed should be used.   
-**Focus**: Focus of the laserbeam. Focus is counted from the top of the material, higher numbers mean greater distance between focus lens and object. Focus -1 means that the focus is inside the material, 1mm below the surface.
-**Frequency**: Use low values (500) for flamable materials (wood), higher values (5000) for acrylic.
-**Ventilation**: TODO, Whether the Lasercutter should ventilate. 
-**Purge**: TODO
+* **Power**: Which percentage of max power should be used.   
+* **Speed**: Which percentage of max speed should be used.   
+* **Focus**: Focus of the laserbeam. Focus is counted from the top of the material, higher numbers mean greater distance between focus lens and object. Focus -1 means that the focus is inside the material, 1mm below the surface.
+* **Frequency**: Use low values (500) for flamable materials (wood), higher values (5000) for acrylic.
+* **Ventilation**: TODO, Whether the Lasercutter should ventilate. 
+* **Purge**: TODO
 
 ## Positioning, resizing and rotating
 
