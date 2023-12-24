@@ -12,7 +12,8 @@ The following machines work fine in daily use by a FabLab/Makerspace/Hackerspace
 * K40 (USB): TODO
 * LTT iLaser 4000 (Ethernet via print server): Germany, Erlangen, FAU FabLab
 * LaserGRBL or similar G-Code based (USB/Serial): TODO
-* RDWorks RUIDA-based, like Bodor BCL 1309-XM, Thunderlaser Nova35: TODO
+* RUIDA-based (RDWorks), like Bodor BCL 1309-XM, Thunderlaser Nova35: Germany, Nuremberg: Fab Lab Region Nürnberg, e.V.
+
 
 # Experimental or Untested
 * HPGL-based plotters: "GoldCutHPGL" driver
