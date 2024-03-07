@@ -84,6 +84,14 @@ As an alternative run `mvn initialize` in a shell at the Visicut projects folder
 
 Edit files, e.g. VisiCut – Source Packages – com.t_oster-VisiCut.gui.VisiCutApp.java
 
+# IntelliJ IDEA
+
+Note: while the Community Edition is sufficient, the commercial one will work just as fine, too.
+
+1. Clone the project, either manually (see above) or through IntelliJ IDEA. Make sure you clone the submodules as well. You can use the Git commandline after cloning the project to do so. Open the built-in terminal and enter `git submodule update --init --recursive`.
+2. Add the LibLaserCut submodule as a project to the parent project. Follow [this guide](https://www.jetbrains.com/help/idea/delegate-build-and-run-actions-to-maven.html#link_unlink_maven_project) and attach the project accordingly. This will ensure that changes in LibLaserCut will be compiled and linked into the resulting binaries, allowing you to develop both projects at the same time.
+
+
 # Compiling and running
 
 ## Commandline
