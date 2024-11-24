@@ -11,7 +11,7 @@ The following machines work fine in daily use by a FabLab/Makerspace/Hackerspace
 * [Smoothieware](www.smoothieware.org) SmoothieBoard (Ethernet): TODO
 * K40 (USB): TODO
 * LTT iLaser 4000 (Ethernet via print server): Germany, Erlangen, FAU FabLab
-* LaserGRBL or similar G-Code based (USB/Serial): TODO
+* LaserGRBL, FluidNC or similar G-Code based (USB/Serial): TODO
 * RUIDA-based (RDWorks), like Bodor BCL 1309-XM, Thunderlaser Nova35: Germany, Nuremberg: Fab Lab Region Nürnberg, e.V.
 
 
