@@ -52,6 +52,10 @@ If you map by color, it is best to use RGB colors.
 Export as: DXF R12 Natural
 
 # Lasercutting Basics
+**Note:** For v2.1 users not loading a lab settings, the following settings and profiles will need to be created before you can export/execute the cut.
+
+There are a combination of profiles that need to be configured and selected before you can make a cut/engrave. 
+Select 'Options' in the top bar to view/modify these profiles.
 
 ## Material
 
